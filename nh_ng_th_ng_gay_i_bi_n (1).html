@@ -1,0 +1,1933 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NHỮNG THẰNG GAY ĐỘI BIỂN</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter & Space Grotesk -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Space Grotesk', 'Inter', 'sans-serif'],
+          },
+          colors: {
+            slateDark: '#0b0f19',
+            cardDark: '#111827',
+            cardHover: '#172033',
+            borderDark: '#1f2937',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #090d16;
+      background-image:
+        radial-gradient(circle at 15% 10%, rgba(56, 189, 248, 0.08), transparent 35%),
+        radial-gradient(circle at 85% 20%, rgba(168, 85, 247, 0.07), transparent 35%),
+        linear-gradient(to bottom, #090d16, #0d1322);
+      color: #f1f5f9;
+      min-height: 100vh;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0b0f19;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #1f2937;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #334155;
+    }
+
+    /* Top 3 Rank Glows & Styling (McTiers vibe) */
+    .rank-1-row {
+      background: linear-gradient(90deg, rgba(234, 179, 8, 0.14) 0%, rgba(17, 24, 39, 0.92) 45%, rgba(17, 24, 39, 0.96) 100%);
+      border-color: rgba(234, 179, 8, 0.45);
+      box-shadow: 0 0 24px -8px rgba(234, 179, 8, 0.35);
+    }
+    .rank-2-row {
+      background: linear-gradient(90deg, rgba(203, 213, 225, 0.13) 0%, rgba(17, 24, 39, 0.92) 45%, rgba(17, 24, 39, 0.96) 100%);
+      border-color: rgba(203, 213, 225, 0.4);
+      box-shadow: 0 0 20px -8px rgba(203, 213, 225, 0.25);
+    }
+    .rank-3-row {
+      background: linear-gradient(90deg, rgba(217, 119, 6, 0.15) 0%, rgba(17, 24, 39, 0.92) 45%, rgba(17, 24, 39, 0.96) 100%);
+      border-color: rgba(217, 119, 6, 0.45);
+      box-shadow: 0 0 20px -8px rgba(217, 119, 6, 0.28);
+    }
+
+    /* Rank Badge Medals */
+    .medal-1 {
+      background: linear-gradient(135deg, #fde047, #ca8a04);
+      color: #422006;
+      box-shadow: 0 0 12px rgba(250, 204, 21, 0.45);
+    }
+    .medal-2 {
+      background: linear-gradient(135deg, #f1f5f9, #94a3b8);
+      color: #0f172a;
+      box-shadow: 0 0 10px rgba(226, 232, 240, 0.35);
+    }
+    .medal-3 {
+      background: linear-gradient(135deg, #fdba74, #b45309);
+      color: #431407;
+      box-shadow: 0 0 10px rgba(245, 158, 11, 0.35);
+    }
+
+    /* Blue Lock Manga Blueprint Grid Background */
+    .bl-grid-bg {
+      background-color: #ffffff;
+      background-image:
+        linear-gradient(to right, rgba(0, 0, 0, 0.12) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(0, 0, 0, 0.12) 1px, transparent 1px);
+      background-size: 16px 16px;
+    }
+
+    .bl-outline-text {
+      color: #ffffff;
+      -webkit-text-stroke: 2px #000000;
+      paint-order: stroke fill;
+      text-shadow: 1px 1px 0px #000;
+    }
+
+    .bl-pentagon {
+      clip-path: polygon(50% 0%, 100% 36%, 82% 100%, 18% 100%, 0% 36%);
+    }
+
+    .bl-vertical-text {
+      writing-mode: vertical-rl;
+      text-orientation: mixed;
+    }
+
+    /* Modal Transition */
+    .modal-backdrop {
+      backdrop-filter: blur(6px);
+      transition: opacity 0.2s ease;
+    }
+    .modal-card {
+      transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.2s ease;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-sky-500/30 selection:text-sky-200">
+
+  <!-- Main Container -->
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 py-6 sm:py-10">
+
+    <!-- Header -->
+    <header class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6">
+      <div class="flex items-center gap-3.5">
+        <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-sky-500 to-indigo-600 flex items-center justify-center shadow-lg shadow-sky-500/20 border border-sky-400/30 shrink-0">
+          <svg class="w-7 h-7 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="12 2 19.5 7 19.5 17 12 22 4.5 17 4.5 7 12 2"></polygon>
+            <circle cx="12" cy="12" r="3"></circle>
+          </svg>
+        </div>
+        <div>
+          <h1 class="font-display text-2xl sm:text-3xl font-extrabold tracking-tight text-white uppercase">
+            NHỮNG THẰNG GAY ĐỘI BIỂN
+          </h1>
+          <p class="text-xs sm:text-sm text-slate-400">
+            Bảng xếp hạng chỉ số phong cách McTiers • Bấm vào avatar <span class="text-sky-400 font-semibold">?</span> hoặc hàng để mở Evaluation
+          </p>
+        </div>
+      </div>
+
+      <!-- Search Bar -->
+      <div class="relative w-full md:w-72">
+        <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="8"></circle>
+          <path d="m21 21-4.3-4.3"></path>
+        </svg>
+        <input
+          id="searchInput"
+          type="text"
+          placeholder="Tìm tên cầu thủ..."
+          class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-slate-900/90 border border-slate-700/80 text-sm text-slate-100 placeholder-slate-500 focus:outline-none focus:border-sky-500 focus:ring-2 focus:ring-sky-500/20 transition"
+        />
+      </div>
+    </header>
+
+    <!-- Category / Stat Tabs -->
+    <nav class="mb-6 bg-slate-900/80 border border-slate-800 rounded-2xl p-1.5 overflow-x-auto">
+      <div id="tabsContainer" class="flex items-center gap-1.5 min-w-max">
+        <!-- Tabs rendered via JS -->
+      </div>
+    </nav>
+
+    <!-- Leaderboard Card -->
+    <main class="bg-slate-900/60 border border-slate-800/90 rounded-2xl p-3 sm:p-5 shadow-2xl">
+      <!-- Column Header (Desktop) -->
+      <div id="tableHeader" class="hidden md:grid grid-cols-12 items-center px-4 pb-3 mb-2 border-b border-slate-800 text-[11px] font-bold uppercase tracking-wider text-slate-400">
+        <!-- Rendered dynamically -->
+      </div>
+
+      <!-- Rows List -->
+      <div id="leaderboardList" class="space-y-2.5">
+        <!-- Player rows rendered via JS -->
+      </div>
+
+      <!-- Empty State -->
+      <div id="emptyState" class="hidden py-14 text-center text-slate-400">
+        <div class="text-4xl mb-2">?</div>
+        <p class="text-sm font-medium">Không tìm thấy cầu thủ nào khớp với tìm kiếm.</p>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="mt-8 text-center text-xs text-slate-500">
+      <p>NHỮNG THẰNG GAY ĐỘI BIỂN • Tổng số cầu thủ: <span id="playerCount" class="text-slate-300 font-semibold">17</span> • Hạng S (90–100), A (80–89), B (70–79), C (60–69), D (50–59), E (40–49), F (30–39), G (0–29)</p>
+    </footer>
+  </div>
+
+  <!-- Blue Lock / Isagi Comprehensive Evaluation Modal -->
+  <div
+    id="evalModal"
+    class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-6 bg-black/80 modal-backdrop opacity-0"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modalPlayerName"
+  >
+    <div id="modalCard" class="modal-card relative w-full max-w-3xl bg-white text-black rounded-lg border-[3px] border-black shadow-2xl overflow-hidden scale-95 opacity-0 max-h-[92vh] overflow-y-auto">
+      <!-- Close Button -->
+      <button
+        id="closeModalBtn"
+        aria-label="Đóng"
+        class="absolute top-2.5 right-2.5 z-20 w-8 h-8 rounded bg-black text-white hover:bg-neutral-800 flex items-center justify-center font-bold text-lg leading-none transition cursor-pointer"
+      >
+        ×
+      </button>
+
+      <!-- Blueprint Sheet Content -->
+      <div class="p-4 sm:p-6 bg-white">
+        <!-- Top Rule -->
+        <div class="border-t-2 border-b border-black h-2 mb-4 mr-10"></div>
+
+        <div class="flex flex-col md:flex-row gap-5 items-stretch">
+          <!-- LEFT COLUMN: Player Badge + Breakdown -->
+          <div class="w-full md:w-[225px] shrink-0 flex flex-row md:flex-col gap-4 justify-between">
+            <!-- Player Card (Name, Pentagon ?, Total OVR) -->
+            <div class="flex-1 md:flex-none flex gap-2 items-start">
+              <div class="flex-1 bl-grid-bg border-2 border-black p-2 relative" style="clip-path: polygon(18px 0%, calc(100% - 14px) 0%, 100% 14px, 100% 100%, 0% 100%, 0% 18px);">
+                <!-- Name -->
+                <div class="text-center border-b-2 border-black pb-1 mb-2 px-1">
+                  <h2 id="modalPlayerName" class="font-display font-black uppercase tracking-tight text-lg leading-tight truncate">
+                    PLAYER
+                  </h2>
+                </div>
+
+                <!-- Pentagon Avatar Frame with "?" or Custom Avatar -->
+                <div class="w-28 h-28 mx-auto bg-black p-[3px] bl-pentagon mb-2.5 flex items-center justify-center">
+                  <div id="modalAvatarBox" class="w-full h-full bg-white bl-pentagon flex items-center justify-center overflow-hidden">
+                    <span class="font-display font-black text-6xl text-black select-none leading-none -mt-1">?</span>
+                  </div>
+                </div>
+
+                <!-- Total Box -->
+                <div class="border-2 border-black bg-white text-center px-2 py-1.5">
+                  <div class="text-[9px] font-bold tracking-wider leading-none text-neutral-700">総合評価</div>
+                  <div class="text-[11px] font-black tracking-widest uppercase mt-0.5">TOTAL</div>
+                  <div id="modalOvrScore" class="font-display font-black text-3xl leading-none mt-0.5">99</div>
+                  <div id="modalOvrGrade" class="font-display font-black text-5xl leading-none bl-outline-text mt-0.5">S</div>
+                </div>
+              </div>
+
+              <!-- Vertical Caption -->
+              <div class="bl-vertical-text text-[10px] font-bold tracking-wider text-neutral-700 py-1 select-none hidden sm:block">
+                Comprehensive Evaluation
+              </div>
+            </div>
+
+            <!-- Ranking Numerical Breakdown -->
+            <div class="w-[140px] sm:w-[165px] md:w-full shrink-0 flex items-center gap-1.5 self-center md:self-auto">
+              <div id="modalBreakdown" class="flex-1 bg-white border border-black/30 p-2 text-xs font-mono space-y-0.5">
+                <!-- Populated dynamically -->
+              </div>
+              <div class="bl-vertical-text text-[9px] font-bold tracking-wide text-neutral-700 select-none leading-tight">
+                【ランクの数値内訳】<br/>Ranking Breakdown
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT COLUMN: Circular Dial & Hexagonal Radar Chart -->
+          <div class="flex-1 flex items-center justify-center min-h-[300px] sm:min-h-[360px]">
+            <svg id="radarSvg" viewBox="0 0 420 420" class="w-full max-w-[390px] h-auto select-none">
+              <!-- Populated dynamically by JS -->
+            </svg>
+          </div>
+        </div>
+
+        <!-- Footer Note inside Modal -->
+        <div class="mt-4 pt-2.5 border-t border-black/30 text-[11px] sm:text-xs font-semibold text-neutral-800 leading-snug">
+          ※ The Comprehensive Evaluation is based on player ratings in Những thằng gay đội biển.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. PLAYER DATA (Exact values for all 17 players)
+    // =========================================================================
+    const CARP_SVG_DATA_URI = `data:image/svg+xml;utf8,` + encodeURIComponent(`
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+        <rect width="120" height="120" fill="#ffffff"/>
+        <!-- Tail fin -->
+        <path d="M88 60 L114 38 C110 52 110 68 114 82 Z" fill="#b45309" stroke="#5c2d06" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M90 60 L108 46 M90 60 L109 60 M90 60 L108 74" stroke="#78350f" stroke-width="1.2" opacity="0.7"/>
+        <!-- Dorsal fin -->
+        <path d="M36 42 C48 22 72 22 82 40 L76 46 C64 38 48 38 36 44 Z" fill="#c2410c" stroke="#5c2d06" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M46 40 L48 31 M56 38 L58 29 M66 38 L67 30 M74 41 L75 33" stroke="#7c2d12" stroke-width="1.1" opacity="0.7"/>
+        <!-- Ventral / Anal fins -->
+        <path d="M50 76 L42 92 C50 90 56 85 59 78 Z" fill="#ea580c" stroke="#5c2d06" stroke-width="1.8" stroke-linejoin="round"/>
+        <path d="M72 74 L68 89 C74 87 80 82 82 72 Z" fill="#c2410c" stroke="#5c2d06" stroke-width="1.8" stroke-linejoin="round"/>
+        <!-- Body -->
+        <defs>
+          <linearGradient id="carpBody" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#785227"/>
+            <stop offset="48%" stop-color="#c9a25e"/>
+            <stop offset="85%" stop-color="#e9d8a6"/>
+            <stop offset="100%" stop-color="#f5ecd2"/>
+          </linearGradient>
+        </defs>
+        <path d="M12 61 C18 42 42 36 68 41 C80 43 88 50 92 60 C88 70 80 77 68 79 C42 84 18 78 12 61 Z" fill="url(#carpBody)" stroke="#4a2e0b" stroke-width="2.4" stroke-linejoin="round"/>
+        <!-- Scales texture -->
+        <g fill="none" stroke="#6b4423" stroke-width="1.1" opacity="0.55">
+          <path d="M36 52 Q42 56 36 60"/>
+          <path d="M44 50 Q50 54 44 58"/>
+          <path d="M52 49 Q58 53 52 57"/>
+          <path d="M60 50 Q66 54 60 58"/>
+          <path d="M68 51 Q74 55 68 59"/>
+          <path d="M40 59 Q46 63 40 67"/>
+          <path d="M48 58 Q54 62 48 66"/>
+          <path d="M56 57 Q62 61 56 65"/>
+          <path d="M64 58 Q70 62 64 66"/>
+          <path d="M72 59 Q78 63 72 67"/>
+          <path d="M44 66 Q50 70 44 74"/>
+          <path d="M52 65 Q58 69 52 73"/>
+          <path d="M60 66 Q66 70 60 74"/>
+          <path d="M68 66 Q74 70 68 74"/>
+        </g>
+        <!-- Gill plate -->
+        <path d="M32 45 C39 53 39 67 31 75" fill="none" stroke="#5c3811" stroke-width="2.2" stroke-linecap="round"/>
+        <!-- Pectoral fin -->
+        <path d="M35 66 C42 68 46 74 44 82 C38 80 34 75 33 68 Z" fill="#ea580c" stroke="#5c2d06" stroke-width="1.6" stroke-linejoin="round"/>
+        <!-- Eye -->
+        <circle cx="24" cy="55" r="4.5" fill="#fef08a" stroke="#3b2308" stroke-width="1.4"/>
+        <circle cx="23.5" cy="55" r="2.2" fill="#0f172a"/>
+        <circle cx="22.7" cy="54.2" r="0.8" fill="#ffffff"/>
+        <!-- Mouth & Barbels (râu cá chép) -->
+        <path d="M12 61 Q16 63 19 61" fill="none" stroke="#3b2308" stroke-width="1.8" stroke-linecap="round"/>
+        <path d="M14 63 Q10 68 12 73" fill="none" stroke="#7c4a16" stroke-width="1.7" stroke-linecap="round"/>
+        <path d="M17 64 Q15 69 17 72" fill="none" stroke="#7c4a16" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+    `);
+
+    const GOLDEN_CARP_SVG_DATA_URI = `data:image/svg+xml;utf8,` + encodeURIComponent(`
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+        <defs>
+          <radialGradient id="underwaterBg" cx="45%" cy="35%" r="75%">
+            <stop offset="0%" stop-color="#1a2614"/>
+            <stop offset="55%" stop-color="#0b1208"/>
+            <stop offset="100%" stop-color="#030602"/>
+          </radialGradient>
+          <linearGradient id="goldBody" x1="15%" y1="10%" x2="60%" y2="95%">
+            <stop offset="0%" stop-color="#a1824a"/>
+            <stop offset="28%" stop-color="#facc15"/>
+            <stop offset="52%" stop-color="#d97706"/>
+            <stop offset="82%" stop-color="#78350f"/>
+            <stop offset="100%" stop-color="#451a03"/>
+          </linearGradient>
+          <linearGradient id="goldGill" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#fde047"/>
+            <stop offset="55%" stop-color="#d97706"/>
+            <stop offset="100%" stop-color="#92400e"/>
+          </linearGradient>
+          <linearGradient id="orangeFin" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#fb923c"/>
+            <stop offset="55%" stop-color="#ea580c"/>
+            <stop offset="100%" stop-color="#9a3412"/>
+          </linearGradient>
+        </defs>
+
+        <!-- Deep dark green-black underwater background -->
+        <rect width="120" height="120" fill="url(#underwaterBg)"/>
+        <circle cx="24" cy="22" r="1.2" fill="#d9f99d" opacity="0.28"/>
+        <circle cx="96" cy="18" r="2.2" fill="#fef08a" opacity="0.14"/>
+        <circle cx="78" cy="28" r="0.9" fill="#d9f99d" opacity="0.22"/>
+        <ellipse cx="58" cy="96" rx="46" ry="12" fill="#020401" opacity="0.65"/>
+
+        <!-- Tail fin -->
+        <path d="M90 58 L119 36 C114 52 114 68 119 86 L92 66 Z" fill="url(#orangeFin)" stroke="#7c2d12" stroke-width="1.4" stroke-linejoin="round"/>
+        <path d="M93 58 L114 43 M94 61 L115 58 M93 64 L114 78" stroke="#431407" stroke-width="1" opacity="0.55"/>
+
+        <!-- Dorsal fin -->
+        <path d="M56 36 C68 25 82 24 88 33 L82 40 C72 36 62 36 56 38 Z" fill="url(#orangeFin)" stroke="#7c2d12" stroke-width="1.2" stroke-linejoin="round"/>
+        <path d="M63 36 L67 28 M71 35 L75 27 M78 36 L82 29" stroke="#7c2d12" stroke-width="1" opacity="0.6"/>
+
+        <!-- Pelvic / Anal fins -->
+        <path d="M64 74 C66 84 74 90 80 86 C78 80 75 76 72 72 Z" fill="url(#orangeFin)" stroke="#7c2d12" stroke-width="1.2" stroke-linejoin="round"/>
+        <path d="M68 74 L74 84 M71 73 L77 82" stroke="#7c2d12" stroke-width="0.9" opacity="0.55"/>
+
+        <!-- Body -->
+        <path d="M8 61 C18 46 38 35 66 36 C82 37 92 46 98 58 C92 70 80 78 62 77 C38 77 18 70 8 61 Z" fill="url(#goldBody)" stroke="#451a03" stroke-width="1.8" stroke-linejoin="round"/>
+
+        <!-- Metallic shimmering golden overlapping scales -->
+        <g fill="none" stroke="#fef08a" stroke-width="1.15" opacity="0.62">
+          <path d="M46 44 Q52 49 46 54"/>
+          <path d="M53 43 Q59 48 53 53"/>
+          <path d="M60 43 Q66 48 60 53"/>
+          <path d="M67 44 Q73 49 67 54"/>
+          <path d="M74 46 Q80 50 74 55"/>
+          <path d="M48 53 Q54 58 48 63"/>
+          <path d="M55 52 Q61 57 55 62"/>
+          <path d="M62 52 Q68 57 62 62"/>
+          <path d="M69 53 Q75 58 69 63"/>
+          <path d="M76 54 Q82 59 76 64"/>
+          <path d="M83 56 Q88 60 83 64"/>
+          <path d="M50 62 Q56 66 50 70"/>
+          <path d="M57 61 Q63 65 57 69"/>
+          <path d="M64 61 Q70 65 64 69"/>
+          <path d="M71 61 Q77 65 71 69"/>
+        </g>
+        <g fill="none" stroke="#78350f" stroke-width="1" opacity="0.58">
+          <path d="M44 45 Q50 50 44 55"/>
+          <path d="M51 44 Q57 49 51 54"/>
+          <path d="M58 44 Q64 49 58 54"/>
+          <path d="M65 45 Q71 50 65 55"/>
+          <path d="M46 54 Q52 59 46 64"/>
+          <path d="M53 53 Q59 58 53 63"/>
+          <path d="M60 53 Q66 58 60 63"/>
+          <path d="M67 54 Q73 59 67 64"/>
+          <path d="M74 55 Q80 60 74 65"/>
+        </g>
+
+        <!-- Prominent golden gill cover -->
+        <path d="M35 45 C46 50 48 64 38 74 C31 74 26 68 25 60 C26 52 30 46 35 45 Z" fill="url(#goldGill)" stroke="#78350f" stroke-width="1.6"/>
+        <path d="M38 44 C48 50 50 64 40 75" fill="none" stroke="#fef3c7" stroke-width="1.6" opacity="0.8"/>
+
+        <!-- Bright orange-red pectoral fin -->
+        <path d="M43 68 C47 78 55 88 60 92 C54 90 46 82 41 72 Z" fill="url(#orangeFin)" stroke="#7c2d12" stroke-width="1.2" stroke-linejoin="round"/>
+        <path d="M44 70 L56 89 M47 71 L57 86" stroke="#ffedd5" stroke-width="0.9" opacity="0.55"/>
+
+        <!-- Dark eye with golden iris ring -->
+        <circle cx="24" cy="56" r="4.6" fill="#facc15" stroke="#451a03" stroke-width="1.3"/>
+        <circle cx="23.5" cy="56" r="2.7" fill="#09090b"/>
+        <circle cx="22.4" cy="54.8" r="0.95" fill="#ffffff"/>
+
+        <!-- Mouth & small orange barbels (whiskers) -->
+        <path d="M8 61 Q13 64 18 62" fill="none" stroke="#451a03" stroke-width="1.6" stroke-linecap="round"/>
+        <path d="M11 63 Q15 70 20 75" fill="none" stroke="#fb923c" stroke-width="1.8" stroke-linecap="round"/>
+        <path d="M14 64 Q17 69 20 72" fill="none" stroke="#fdba74" stroke-width="1.1" stroke-linecap="round"/>
+      </svg>
+    `);
+
+    const MONKEY_SVG_DATA_URI = `data:image/svg+xml;utf8,` + encodeURIComponent(`
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+        <defs>
+          <radialGradient id="forestBg" cx="50%" cy="35%" r="75%">
+            <stop offset="0%" stop-color="#fefce8"/>
+            <stop offset="45%" stop-color="#d9f99d"/>
+            <stop offset="80%" stop-color="#bef264"/>
+            <stop offset="100%" stop-color="#a3e635"/>
+          </radialGradient>
+          <linearGradient id="furBody" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#d6b48c"/>
+            <stop offset="55%" stop-color="#a67c52"/>
+            <stop offset="100%" stop-color="#6f4e37"/>
+          </linearGradient>
+          <linearGradient id="faceGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#e7b89c"/>
+            <stop offset="65%" stop-color="#c98e6b"/>
+            <stop offset="100%" stop-color="#a86d4c"/>
+          </linearGradient>
+          <linearGradient id="branchGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#d4b483"/>
+            <stop offset="50%" stop-color="#a47551"/>
+            <stop offset="100%" stop-color="#6c4a2e"/>
+          </linearGradient>
+        </defs>
+
+        <!-- Bright softly blurred warm green/cream natural forest background -->
+        <rect width="120" height="120" fill="url(#forestBg)"/>
+        <circle cx="22" cy="24" r="22" fill="#fef9c3" opacity="0.55"/>
+        <circle cx="98" cy="28" r="26" fill="#ecfccb" opacity="0.5"/>
+        <circle cx="15" cy="90" r="20" fill="#d9f99d" opacity="0.45"/>
+        <circle cx="105" cy="88" r="22" fill="#fef08a" opacity="0.35"/>
+        <path d="M0 44 Q28 52 52 38" fill="none" stroke="#b5a687" stroke-width="2" opacity="0.4"/>
+        <path d="M12 0 L34 42" fill="none" stroke="#c8bc9e" stroke-width="1.5" opacity="0.35"/>
+
+        <!-- Hanging tail -->
+        <path d="M46 84 C38 96 34 108 26 120" fill="none" stroke="#8b6647" stroke-width="7.5" stroke-linecap="round"/>
+        <path d="M46 84 C38 96 34 108 26 120" fill="none" stroke="#b38f6e" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+
+        <!-- Curving light brown/tan tree branch -->
+        <path d="M0 72 Q42 82 72 90 Q90 96 86 120" fill="none" stroke="url(#branchGrad)" stroke-width="8.5" stroke-linecap="round"/>
+        <path d="M0 70 Q42 80 72 88" fill="none" stroke="#e5cfa8" stroke-width="1.6" opacity="0.65"/>
+
+        <!-- Torso & warm tan-brown fur -->
+        <ellipse cx="60" cy="64" rx="22" ry="26" fill="url(#furBody)"/>
+        <!-- Lighter cream chest -->
+        <ellipse cx="61" cy="56" rx="12" ry="16" fill="#f3e5d0" opacity="0.82"/>
+
+        <!-- Tucked legs -->
+        <path d="M42 62 C38 78 46 88 58 88 C66 88 74 80 76 62 C70 58 64 62 60 66 C55 62 48 58 42 62 Z" fill="url(#furBody)"/>
+        <path d="M52 60 C48 70 52 80 60 82 C68 80 72 70 68 60" fill="none" stroke="#6f4e37" stroke-width="1.8" opacity="0.55"/>
+
+        <!-- Arms & hanging paw -->
+        <path d="M41 44 C36 54 44 62 56 64 C59 64 60 72 58 79" fill="none" stroke="#8b623f" stroke-width="8" stroke-linecap="round"/>
+        <path d="M56 76 C55 81 58 84 61 81 M58 75 C59 80 62 82 64 79 M53 77 C52 81 55 83 57 80" fill="none" stroke="#4a311e" stroke-width="2" stroke-linecap="round"/>
+
+        <!-- Bottom paws resting on branch -->
+        <ellipse cx="68" cy="86" rx="8" ry="4.5" fill="#7c5536" stroke="#4a311e" stroke-width="1"/>
+        <path d="M64 85 L68 88 M67 84 L71 87 M70 84 L73 86" stroke="#3b2616" stroke-width="1.1" stroke-linecap="round"/>
+
+        <!-- Ears sticking out slightly -->
+        <ellipse cx="45" cy="24" rx="5.5" ry="6" fill="#dfb095" stroke="#9e6c4e" stroke-width="1"/>
+        <ellipse cx="77" cy="24" rx="5.5" ry="6" fill="#dfb095" stroke="#9e6c4e" stroke-width="1"/>
+
+        <!-- Head shape -->
+        <ellipse cx="61" cy="26" rx="16.5" ry="18" fill="url(#faceGrad)" stroke="#7c4f33" stroke-width="1"/>
+
+        <!-- Dark brown parted hair tuft ("bonnet") on top of head -->
+        <path d="M47 16 C48 8 56 7 61 11 C66 7 74 8 75 16 C71 13 65 13 61 15 C57 13 51 13 47 16 Z" fill="#3e271a"/>
+        <path d="M51 12 L57 14 M71 12 L65 14 M61 8 L61 14" stroke="#24160e" stroke-width="1.2" stroke-linecap="round"/>
+
+        <!-- Expressive round dark-ringed eyes -->
+        <g>
+          <!-- Eye sockets / brow ridge -->
+          <path d="M49 20 Q55 17 61 20 Q67 17 73 20" fill="none" stroke="#8a5638" stroke-width="1.4" stroke-linecap="round"/>
+          <!-- Left eye -->
+          <ellipse cx="56" cy="24" rx="3.8" ry="3.2" fill="#f5e6d3" stroke="#1e1510" stroke-width="1.3"/>
+          <circle cx="56.4" cy="24" r="2.1" fill="#18120e"/>
+          <circle cx="55.6" cy="23.2" r="0.7" fill="#ffffff"/>
+          <!-- Right eye -->
+          <ellipse cx="66" cy="24" rx="3.8" ry="3.2" fill="#f5e6d3" stroke="#1e1510" stroke-width="1.3"/>
+          <circle cx="65.6" cy="24" r="2.1" fill="#18120e"/>
+          <circle cx="64.8" cy="23.2" r="0.7" fill="#ffffff"/>
+        </g>
+
+        <!-- Nose & calm mouth -->
+        <path d="M59 30 Q58 32 59.5 32.5 M63 30 Q64 32 62.5 32.5" fill="none" stroke="#5c351e" stroke-width="1.1" stroke-linecap="round"/>
+        <path d="M54 36 Q61 38 68 36" fill="none" stroke="#5c351e" stroke-width="1.3" stroke-linecap="round"/>
+      </svg>
+    `);
+
+    const TRASH_BIN_SVG_DATA_URI = `data:image/svg+xml;utf8,` + encodeURIComponent(`
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+        <defs>
+          <linearGradient id="binBody" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#3f3f46"/>
+            <stop offset="20%" stop-color="#52525b"/>
+            <stop offset="50%" stop-color="#27272a"/>
+            <stop offset="85%" stop-color="#18181b"/>
+            <stop offset="100%" stop-color="#3f3f46"/>
+          </linearGradient>
+          <linearGradient id="bagGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#52525b"/>
+            <stop offset="45%" stop-color="#27272a"/>
+            <stop offset="100%" stop-color="#09090b"/>
+          </linearGradient>
+        </defs>
+
+        <!-- Clean white background -->
+        <rect width="120" height="120" fill="#ffffff"/>
+
+        <!-- Soft floor shadow -->
+        <ellipse cx="60" cy="111" rx="34" ry="4.5" fill="#000000" opacity="0.14"/>
+
+        <!-- Overflowing trash pile (behind bag rim) -->
+        <g>
+          <!-- Crumpled kraft & white paper base -->
+          <path d="M22 44 C20 30 30 22 42 20 C48 12 60 8 70 15 C82 14 92 22 95 34 C99 38 98 46 92 48 L26 48 Z" fill="#e7e5e4" stroke="#78716c" stroke-width="1"/>
+          <path d="M36 22 L46 14 L58 18 L52 32 L38 30 Z" fill="#d6d3d1" stroke="#78716c" stroke-width="0.9" stroke-linejoin="round"/>
+          <path d="M52 12 L64 10 L72 20 L62 28 L50 22 Z" fill="#f5f5f4" stroke="#a8a29e" stroke-width="0.9" stroke-linejoin="round"/>
+          <path d="M62 28 L76 22 L86 30 L78 40 L64 38 Z" fill="#d4a373" stroke="#8d5b32" stroke-width="0.9" stroke-linejoin="round"/>
+          <path d="M32 30 L48 26 L54 38 L38 42 Z" fill="#c9a27e" stroke="#7c5634" stroke-width="0.9" stroke-linejoin="round"/>
+          <!-- Dark crumpled wrapper -->
+          <path d="M46 22 L56 20 L60 28 L50 32 Z" fill="#27272a" stroke="#09090b" stroke-width="0.8"/>
+          <!-- Green plastic bottle / wrapper -->
+          <path d="M74 18 L84 16 L88 26 L78 30 Z" fill="#22c55e" stroke="#15803d" stroke-width="0.9" stroke-linejoin="round"/>
+          <path d="M74 34 L88 30 L92 38 L78 42 Z" fill="#16a34a" stroke="#14532d" stroke-width="0.9" stroke-linejoin="round"/>
+          <!-- Blue plastic bottle -->
+          <path d="M76 26 L92 22 L95 29 L79 34 Z" fill="#60a5fa" stroke="#1d4ed8" stroke-width="0.9" stroke-linejoin="round"/>
+          <circle cx="94" cy="25" r="2.2" fill="#1e40af"/>
+          <!-- Red soda can / box -->
+          <path d="M88 29 L98 25 L103 35 L93 39 Z" fill="#ef4444" stroke="#991b1b" stroke-width="0.9" stroke-linejoin="round"/>
+          <path d="M90 30 L94 28 L97 34 L93 36 Z" fill="#fca5a5" opacity="0.8"/>
+          <!-- Yellow wrapper / cup -->
+          <circle cx="43" cy="36" r="5" fill="#facc15" stroke="#a16207" stroke-width="0.9"/>
+          <!-- Light blue wrapper -->
+          <path d="M26 36 L38 33 L41 42 L29 44 Z" fill="#93c5fd" stroke="#2563eb" stroke-width="0.8"/>
+          <!-- Silver soda can top -->
+          <ellipse cx="55" cy="40" rx="5.5" ry="3.5" fill="#d4d4d8" stroke="#52525b" stroke-width="0.9"/>
+          <ellipse cx="55" cy="40" rx="2.8" ry="1.5" fill="#71717a"/>
+          <!-- Extra crumpled paper highlights -->
+          <path d="M28 28 L35 24 L37 32 L29 33 Z" fill="#fef3c7" stroke="#b45309" stroke-width="0.7"/>
+          <path d="M58 17 L64 14 L67 21 L60 22 Z" fill="#e5e7eb" stroke="#6b7280" stroke-width="0.7"/>
+        </g>
+
+        <!-- Black slatted plastic trash bin body -->
+        <path d="M25 52 L95 52 L89 103 C88.5 107 76 111 60 111 C44 111 31.5 107 31 103 Z" fill="url(#binBody)" stroke="#18181b" stroke-width="1.5" stroke-linejoin="round"/>
+
+        <!-- Vertical slats & ridges -->
+        <g stroke="#09090b" stroke-width="1.2" opacity="0.75">
+          <line x1="34" y1="53" x2="37" y2="106"/>
+          <line x1="42" y1="53" x2="44" y2="108.5"/>
+          <line x1="51" y1="53" x2="52" y2="110"/>
+          <line x1="60" y1="53" x2="60" y2="111"/>
+          <line x1="69" y1="53" x2="68" y2="110"/>
+          <line x1="78" y1="53" x2="76" y2="108.5"/>
+          <line x1="86" y1="53" x2="83" y2="106"/>
+        </g>
+        <g stroke="#a1a1aa" stroke-width="0.8" opacity="0.38">
+          <line x1="35.5" y1="53" x2="38.5" y2="106"/>
+          <line x1="43.5" y1="53" x2="45.5" y2="108.5"/>
+          <line x1="52.5" y1="53" x2="53.5" y2="110"/>
+          <line x1="70.5" y1="53" x2="69.5" y2="110"/>
+          <line x1="79.5" y1="53" x2="77.5" y2="108.5"/>
+        </g>
+
+        <!-- Crumpled black garbage bag rim draped over top -->
+        <path d="M17 42 C22 40 26 44 33 43 C42 42 50 45 60 44 C70 43 78 46 88 43 C95 41 100 39 103 44 C105 49 101 55 95 57 C88 59 78 58 69 57 C60 56 50 58 40 57 C30 56 22 57 18 52 C15 48 15 44 17 42 Z" fill="url(#bagGrad)" stroke="#09090b" stroke-width="1.4" stroke-linejoin="round"/>
+        <!-- Bag fold highlights -->
+        <path d="M22 46 Q30 52 38 48 M42 48 Q52 54 62 49 M66 49 Q78 55 89 48 M92 47 Q98 51 100 45" fill="none" stroke="#71717a" stroke-width="1.2" stroke-linecap="round" opacity="0.65"/>
+        <path d="M26 53 Q35 55 44 52 M56 53 Q66 56 76 52 M80 54 Q88 55 94 52" fill="none" stroke="#a1a1aa" stroke-width="0.9" stroke-linecap="round" opacity="0.4"/>
+      </svg>
+    `);
+
+    const GREEN_BINS_SVG_DATA_URI = `data:image/svg+xml;utf8,` + encodeURIComponent(`
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+        <defs>
+          <linearGradient id="wallBg" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#e5e5e5"/>
+            <stop offset="100%" stop-color="#b8b5b0"/>
+          </linearGradient>
+          <linearGradient id="sidewalkGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#9e9991"/>
+            <stop offset="55%" stop-color="#87827b"/>
+            <stop offset="100%" stop-color="#6e6a64"/>
+          </linearGradient>
+          <linearGradient id="greenBinGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#15803d"/>
+            <stop offset="35%" stop-color="#22c55e"/>
+            <stop offset="75%" stop-color="#16a34a"/>
+            <stop offset="100%" stop-color="#14532d"/>
+          </linearGradient>
+        </defs>
+
+        <!-- Concrete building / dark metal gate background -->
+        <rect width="120" height="58" fill="#1f1d1d"/>
+        <rect x="0" y="0" width="28" height="56" fill="#2b2626"/>
+        <rect x="34" y="0" width="44" height="56" fill="url(#wallBg)"/>
+        <rect x="44" y="0" width="24" height="44" fill="#171717"/>
+        <!-- Metal gate bars -->
+        <g stroke="#525252" stroke-width="1.2">
+          <line x1="6" y1="6" x2="6" y2="54"/>
+          <line x1="12" y1="6" x2="12" y2="54"/>
+          <line x1="18" y1="6" x2="18" y2="54"/>
+          <line x1="24" y1="6" x2="24" y2="54"/>
+          <line x1="48" y1="2" x2="48" y2="44"/>
+          <line x1="53" y1="2" x2="53" y2="44"/>
+          <line x1="58" y1="2" x2="58" y2="44"/>
+          <line x1="63" y1="2" x2="63" y2="44"/>
+        </g>
+        <!-- Utility box / white pillar between bins -->
+        <rect x="52" y="18" width="16" height="48" fill="#d6d3d1" stroke="#78716c" stroke-width="1"/>
+        <rect x="54" y="21" width="12" height="18" fill="#f0f9ff" stroke="#94a3b8" stroke-width="0.7"/>
+        <line x1="55" y1="25" x2="64" y2="25" stroke="#94a3b8" stroke-width="0.7"/>
+        <line x1="55" y1="28" x2="62" y2="28" stroke="#94a3b8" stroke-width="0.7"/>
+        <line x1="55" y1="31" x2="64" y2="31" stroke="#94a3b8" stroke-width="0.7"/>
+
+        <!-- Concrete sidewalk -->
+        <rect y="56" width="120" height="64" fill="url(#sidewalkGrad)"/>
+        <path d="M0 102 L120 94" stroke="#57534e" stroke-width="1.5" opacity="0.6"/>
+
+        <!-- Overflowing trash behind/on top of LEFT green bin -->
+        <g>
+          <path d="M18 46 C18 36 28 32 36 33 C44 31 50 38 49 48 Z" fill="#f5f5f4" stroke="#78716c" stroke-width="0.8"/>
+          <circle cx="33" cy="39" r="7" fill="#d9f99d" stroke="#65a30d" stroke-width="0.8"/>
+          <path d="M36 36 C42 32 48 36 47 44 L36 44 Z" fill="#a8a29e" stroke="#57534e" stroke-width="0.7"/>
+          <path d="M22 44 C26 39 34 40 36 46 L20 48 Z" fill="#e0f2fe" stroke="#38bdf8" stroke-width="0.7"/>
+        </g>
+
+        <!-- Overflowing trash behind/on top of RIGHT green bin -->
+        <g>
+          <path d="M62 46 C62 34 72 28 84 32 C92 34 96 40 94 48 Z" fill="#e7e5e4" stroke="#78716c" stroke-width="0.8"/>
+          <circle cx="76" cy="38" r="5.5" fill="#facc15" stroke="#ca8a04" stroke-width="0.7"/>
+          <path d="M80 35 C86 31 93 34 94 42 L80 44 Z" fill="#f5f5f4" stroke="#a8a29e" stroke-width="0.7"/>
+          <path d="M64 42 L74 39 L76 47 L62 47 Z" fill="#bae6fd" stroke="#0284c7" stroke-width="0.7"/>
+        </g>
+
+        <!-- LEFT Green Wheelie Trash Bin -->
+        <g>
+          <rect x="20" y="48" width="28" height="39" rx="3" fill="url(#greenBinGrad)" stroke="#14532d" stroke-width="1.2"/>
+          <rect x="19" y="46" width="30" height="5" rx="1.5" fill="#22c55e" stroke="#14532d" stroke-width="1"/>
+          <rect x="24" y="54" width="20" height="26" rx="2" fill="#16a34a" stroke="#14532d" stroke-width="0.8" opacity="0.7"/>
+          <circle cx="25" cy="87" r="3" fill="#18181b"/>
+          <circle cx="43" cy="87" r="3" fill="#18181b"/>
+          <!-- Plastic bag hanging over front -->
+          <path d="M30 48 C34 45 42 48 44 54 C42 58 36 58 32 54 Z" fill="#e0f2fe" stroke="#64748b" stroke-width="0.8" opacity="0.9"/>
+        </g>
+
+        <!-- RIGHT Green Wheelie Trash Bin -->
+        <g>
+          <rect x="64" y="48" width="29" height="40" rx="3" fill="url(#greenBinGrad)" stroke="#14532d" stroke-width="1.2"/>
+          <rect x="63" y="46" width="31" height="5" rx="1.5" fill="#22c55e" stroke="#14532d" stroke-width="1"/>
+          <rect x="68" y="54" width="21" height="27" rx="2" fill="#16a34a" stroke="#14532d" stroke-width="0.8" opacity="0.7"/>
+          <circle cx="69" cy="88" r="3" fill="#18181b"/>
+          <circle cx="88" cy="88" r="3" fill="#18181b"/>
+        </g>
+
+        <!-- Piles of colorful garbage bags & scattered litter around the bins -->
+        <g>
+          <!-- Black & white bags on left -->
+          <ellipse cx="10" cy="84" rx="8" ry="6" fill="#27272a" stroke="#09090b" stroke-width="0.8"/>
+          <ellipse cx="18" cy="86" rx="7" ry="6.5" fill="#f5f5f4" stroke="#a8a29e" stroke-width="0.8"/>
+          <path d="M4 76 C8 70 16 70 20 76 L6 79 Z" fill="#facc15" stroke="#a16207" stroke-width="0.7"/>
+          <!-- Red garbage bag in middle -->
+          <ellipse cx="55" cy="86" rx="9" ry="7.5" fill="#ef4444" stroke="#991b1b" stroke-width="0.9"/>
+          <path d="M51 80 Q55 76 59 80" fill="none" stroke="#fecaca" stroke-width="1"/>
+          <!-- Green bag & cardboard on right -->
+          <ellipse cx="96" cy="86" rx="9" ry="7" fill="#16a34a" stroke="#14532d" stroke-width="0.8"/>
+          <path d="M98 72 L114 78 L110 90 L94 84 Z" fill="#b4834e" stroke="#78350f" stroke-width="0.8"/>
+          <!-- Foreground scattered litter -->
+          <path d="M24 98 L34 95 L38 104 L26 107 Z" fill="#f5f5f4" stroke="#94a3b8" stroke-width="0.7"/>
+          <circle cx="46" cy="100" r="6" fill="#e0f2fe" stroke="#38bdf8" stroke-width="0.7"/>
+          <ellipse cx="62" cy="103" rx="8" ry="5" fill="#fecdd3" stroke="#be123c" stroke-width="0.7"/>
+          <circle cx="78" cy="101" r="6.5" fill="#d6d3d1" stroke="#78716c" stroke-width="0.7"/>
+          <path d="M84 96 L94 94 L98 103 L86 106 Z" fill="#fef08a" stroke="#ca8a04" stroke-width="0.7"/>
+          <ellipse cx="104" cy="99" rx="6" ry="4.5" fill="#bbf7d0" stroke="#15803d" stroke-width="0.7"/>
+          <rect x="42" y="108" width="9" height="5" rx="1" fill="#f87171" stroke="#991b1b" stroke-width="0.6"/>
+          <rect x="56" y="109" width="11" height="4.5" rx="1" fill="#ffffff" stroke="#94a3b8" stroke-width="0.6"/>
+          <rect x="72" y="108" width="8" height="5" rx="1" fill="#60a5fa" stroke="#1d4ed8" stroke-width="0.6"/>
+          <circle cx="34" cy="109" r="3" fill="#fb923c" stroke="#c2410c" stroke-width="0.6"/>
+        </g>
+      </svg>
+    `);
+
+    const DENTED_DOLL_SVG_DATA_URI = `data:image/svg+xml;utf8,` + encodeURIComponent(`
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+        <defs>
+          <radialGradient id="dollBg" cx="50%" cy="40%" r="75%">
+            <stop offset="0%" stop-color="#3a1e16"/>
+            <stop offset="55%" stop-color="#24110c"/>
+            <stop offset="100%" stop-color="#140805"/>
+          </radialGradient>
+          <linearGradient id="dollSkin" x1="25%" y1="15%" x2="80%" y2="85%">
+            <stop offset="0%" stop-color="#f2c49e"/>
+            <stop offset="45%" stop-color="#d99d73"/>
+            <stop offset="85%" stop-color="#b5744a"/>
+            <stop offset="100%" stop-color="#8c5230"/>
+          </linearGradient>
+          <radialGradient id="dentShadow" cx="42%" cy="42%" r="60%">
+            <stop offset="0%" stop-color="#5e2a17" opacity="0.82"/>
+            <stop offset="55%" stop-color="#7c3a21" opacity="0.48"/>
+            <stop offset="100%" stop-color="#d99d73" opacity="0"/>
+          </radialGradient>
+          <linearGradient id="pinkOutfit" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#f9d8e6"/>
+            <stop offset="55%" stop-color="#eab8ce"/>
+            <stop offset="100%" stop-color="#d192ae"/>
+          </linearGradient>
+        </defs>
+
+        <!-- Dark brown background -->
+        <rect width="120" height="120" fill="url(#dollBg)"/>
+
+        <!-- Soft pink baby outfit / shoulders -->
+        <path d="M-8 122 L-4 52 C10 42 26 42 40 50 L118 106 L124 122 Z" fill="url(#pinkOutfit)" stroke="#b37490" stroke-width="1.2"/>
+        <!-- Outfit fold shadows -->
+        <path d="M2 80 Q28 72 52 94 M8 98 Q38 92 66 114" fill="none" stroke="#c486a2" stroke-width="2" stroke-linecap="round" opacity="0.55"/>
+
+        <!-- Small white/light-blue bear patch on chest -->
+        <g transform="translate(22, 84) rotate(-18)">
+          <circle cx="-11" cy="-9" r="5.5" fill="#e0f2fe" stroke="#94a3b8" stroke-width="0.9"/>
+          <circle cx="11" cy="-9" r="5.5" fill="#e0f2fe" stroke="#94a3b8" stroke-width="0.9"/>
+          <ellipse cx="0" cy="2" rx="13" ry="12" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
+          <!-- Small bow/ear accent -->
+          <path d="M-5 -8 L0 -5 L5 -8 L2 -12 L0 -10 L-2 -12 Z" fill="#a78bfa" opacity="0.75"/>
+          <!-- Cute eyes & pink mouth -->
+          <circle cx="-4.5" cy="0" r="1.4" fill="#475569"/>
+          <circle cx="4.5" cy="0" r="1.4" fill="#475569"/>
+          <ellipse cx="0" cy="5.5" rx="3.5" ry="2.6" fill="#fbcfe8" stroke="#9d174d" stroke-width="0.6"/>
+        </g>
+
+        <!-- Tilted plastic baby doll head with noticeably dented/caved-in forehead -->
+        <g transform="translate(60, 42) rotate(24)">
+          <!-- Neck -->
+          <rect x="-16" y="18" width="32" height="18" rx="6" fill="#c48259"/>
+
+          <!-- Head silhouette with caved-in right-upper forehead/temple dent -->
+          <path d="M-30 2 C-34 -18 -20 -36 0 -36 C12 -36 22 -30 26 -20 C18 -14 14 -6 22 4 C29 12 24 26 8 28 C-10 30 -26 22 -30 2 Z" fill="url(#dollSkin)" stroke="#7c4728" stroke-width="1.4" stroke-linejoin="round"/>
+
+          <!-- Deep dent/caved-in shading across forehead -->
+          <ellipse cx="4" cy="-14" rx="22" ry="16" fill="url(#dentShadow)"/>
+          <path d="M-8 -28 C6 -22 14 -8 10 10" fill="none" stroke="#5e2a17" stroke-width="2.4" stroke-linecap="round" opacity="0.35"/>
+
+          <!-- Subtle forehead highlight on left -->
+          <ellipse cx="-16" cy="-14" rx="8" ry="11" fill="#fde3cb" opacity="0.28"/>
+
+          <!-- Left & right ears (partially visible) -->
+          <path d="M22 6 C32 4 35 16 25 22" fill="#d99d73" stroke="#7c4728" stroke-width="1.2"/>
+          <path d="M24 10 C28 10 29 15 24 18" fill="none" stroke="#9a5c38" stroke-width="1"/>
+
+          <!-- Soft rosy cheeks -->
+          <ellipse cx="-16" cy="8" rx="7" ry="4.5" fill="#e07a5f" opacity="0.35"/>
+          <ellipse cx="6" cy="10" rx="6" ry="4" fill="#e07a5f" opacity="0.28"/>
+
+          <!-- Eyes (slightly tilted/vacant doll stare) -->
+          <g>
+            <!-- Left eye -->
+            <ellipse cx="-12" cy="-2" rx="4.2" ry="3.4" fill="#ffffff" stroke="#3b2314" stroke-width="1"/>
+            <circle cx="-11.5" cy="-1.5" r="2.2" fill="#18120e"/>
+            <circle cx="-12.4" cy="-2.5" r="0.7" fill="#ffffff"/>
+            <!-- Right eye -->
+            <ellipse cx="5" cy="-1" rx="3.8" ry="3" fill="#ffffff" stroke="#3b2314" stroke-width="1"/>
+            <circle cx="5.2" cy="-0.6" r="1.9" fill="#18120e"/>
+            <circle cx="4.5" cy="-1.5" r="0.6" fill="#ffffff"/>
+          </g>
+
+          <!-- Faint eyebrows -->
+          <path d="M-17 -8 Q-12 -11 -7 -8" fill="none" stroke="#7c4728" stroke-width="1.1" stroke-linecap="round"/>
+          <path d="M1 -7 Q5 -9 9 -6" fill="none" stroke="#7c4728" stroke-width="1" stroke-linecap="round"/>
+
+          <!-- Small nose & open pouty doll mouth -->
+          <path d="M-6 5 Q-3 8 0 5" fill="none" stroke="#8c5230" stroke-width="1.4" stroke-linecap="round"/>
+          <path d="M-11 14 Q-4 10 3 14 Q-4 19 -11 14 Z" fill="#c25941" stroke="#7c3020" stroke-width="0.9"/>
+          <path d="M-9 14.5 Q-4 16 1 14.5" fill="none" stroke="#7c3020" stroke-width="0.8"/>
+        </g>
+
+        <!-- Pink ruffled collar draped over the neck/chest -->
+        <path d="M22 44 C28 54 38 62 50 66 C64 70 78 68 88 78 C74 82 54 78 38 68 C26 60 18 52 22 44 Z" fill="#f472b6" stroke="#be185d" stroke-width="1.2" stroke-linejoin="round"/>
+        <path d="M30 48 C40 58 58 66 80 74" fill="none" stroke="#fbcfe8" stroke-width="1.8" stroke-linecap="round" opacity="0.85"/>
+      </svg>
+    `);
+
+    const TOOTHPICK_SVG_DATA_URI = `data:image/svg+xml;utf8,` + encodeURIComponent(`
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+        <defs>
+          <radialGradient id="tpBg" cx="50%" cy="40%" r="75%">
+            <stop offset="0%" stop-color="#ffffff"/>
+            <stop offset="100%" stop-color="#e2e8f0"/>
+          </radialGradient>
+          <linearGradient id="woodGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#f3d9a4"/>
+            <stop offset="35%" stop-color="#dfba7a"/>
+            <stop offset="72%" stop-color="#c69750"/>
+            <stop offset="100%" stop-color="#9e7134"/>
+          </linearGradient>
+        </defs>
+
+        <!-- Soft clean light background -->
+        <rect width="120" height="120" fill="url(#tpBg)"/>
+
+        <!-- Subtle diagonal drop shadow -->
+        <g transform="translate(62, 65) rotate(-42)">
+          <polygon points="-48,0 -34,-3.6 34,-3.6 48,0 34,3.6 -34,3.6" fill="#0f172a" opacity="0.14"/>
+        </g>
+
+        <!-- Simple clean wooden toothpick (que tăm) -->
+        <g transform="translate(60, 60) rotate(-42)">
+          <polygon points="-48,0 -33,-3.8 33,-3.8 48,0 33,3.8 -33,3.8" fill="url(#woodGrad)" stroke="#7c5321" stroke-width="1" stroke-linejoin="round"/>
+          <!-- Light highlight along top edge -->
+          <line x1="-36" y1="-1.6" x2="36" y2="-1.6" stroke="#fef3c7" stroke-width="0.9" stroke-linecap="round" opacity="0.8"/>
+          <!-- Subtle bamboo/wood grain lines -->
+          <line x1="-26" y1="0.8" x2="18" y2="0.8" stroke="#8f632a" stroke-width="0.6" stroke-linecap="round" opacity="0.55"/>
+          <line x1="-8" y1="2.1" x2="30" y2="2.1" stroke="#7c5321" stroke-width="0.5" stroke-linecap="round" opacity="0.45"/>
+        </g>
+      </svg>
+    `);
+
+    const ZEUS_SVG_DATA_URI = `data:image/svg+xml;utf8,` + encodeURIComponent(`
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+        <defs>
+          <radialGradient id="zeusBg" cx="50%" cy="32%" r="78%">
+            <stop offset="0%" stop-color="#f8fafc"/>
+            <stop offset="55%" stop-color="#e2e8f0"/>
+            <stop offset="100%" stop-color="#cbd5e1"/>
+          </radialGradient>
+          <linearGradient id="haloGold" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#fef08a"/>
+            <stop offset="45%" stop-color="#d4a373"/>
+            <stop offset="100%" stop-color="#9a6b32"/>
+          </linearGradient>
+          <linearGradient id="zeusSkin" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#f2c6a0"/>
+            <stop offset="55%" stop-color="#d4956a"/>
+            <stop offset="100%" stop-color="#a66742"/>
+          </linearGradient>
+          <linearGradient id="robeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#ffffff"/>
+            <stop offset="55%" stop-color="#dbeafe"/>
+            <stop offset="100%" stop-color="#64748b"/>
+          </linearGradient>
+          <linearGradient id="goldArmor" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#fde047"/>
+            <stop offset="50%" stop-color="#b45309"/>
+            <stop offset="100%" stop-color="#451a03"/>
+          </linearGradient>
+          <linearGradient id="boltGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#ffffff"/>
+            <stop offset="45%" stop-color="#fef08a"/>
+            <stop offset="100%" stop-color="#f59e0b"/>
+          </linearGradient>
+        </defs>
+
+        <!-- Bright sky-marble background -->
+        <rect width="120" height="120" fill="url(#zeusBg)"/>
+
+        <!-- Golden patterned circular halo/disc behind Zeus -->
+        <circle cx="58" cy="36" r="46" fill="none" stroke="url(#haloGold)" stroke-width="11" opacity="0.92"/>
+        <circle cx="58" cy="36" r="46" fill="none" stroke="#78350f" stroke-width="1" stroke-dasharray="3 2.5" opacity="0.55"/>
+        <circle cx="58" cy="36" r="51.5" fill="none" stroke="#78350f" stroke-width="1.2" opacity="0.7"/>
+        <circle cx="58" cy="36" r="40.5" fill="none" stroke="#78350f" stroke-width="1.2" opacity="0.7"/>
+        <!-- Small golden crown lightning emblem -->
+        <polygon points="59,4 66,4 61,16 67,16 56,28 59,18 54,18" fill="#d97706" opacity="0.85"/>
+
+        <!-- Flowing white/blue robe skirt -->
+        <path d="M24 120 L34 74 L84 74 L108 120 Z" fill="url(#robeGrad)" stroke="#475569" stroke-width="1"/>
+        <path d="M48 80 L76 120 M62 76 L94 120" stroke="#94a3b8" stroke-width="1.6" opacity="0.65"/>
+
+        <!-- Muscular arms & torso -->
+        <path d="M28 40 C22 48 18 62 15 74 L27 78 L34 56 Z" fill="url(#zeusSkin)" stroke="#7c4728" stroke-width="0.9"/>
+        <path d="M62 28 C74 30 82 38 82 52 L68 58 Z" fill="url(#zeusSkin)" stroke="#7c4728" stroke-width="0.9"/>
+        <path d="M32 34 L62 34 L58 70 L36 70 Z" fill="url(#zeusSkin)" stroke="#7c4728" stroke-width="0.9"/>
+        <!-- Abs & chest contour -->
+        <path d="M36 46 Q46 50 56 46 M38 54 Q46 57 54 54 M39 62 Q46 65 53 62 M46 44 L46 66" fill="none" stroke="#8c5230" stroke-width="1.1" stroke-linecap="round" opacity="0.65"/>
+
+        <!-- White-and-blue draped shoulder sash with gold trim -->
+        <path d="M30 34 L39 70 L28 70 L24 38 Z" fill="#ffffff" stroke="#b45309" stroke-width="1.2"/>
+
+        <!-- Gold bracers / armguards -->
+        <path d="M18 60 L30 56 L26 72 L15 74 Z" fill="url(#goldArmor)" stroke="#451a03" stroke-width="0.9"/>
+        <path d="M64 38 L78 34 L82 48 L68 52 Z" fill="url(#goldArmor)" stroke="#451a03" stroke-width="0.9"/>
+
+        <!-- Ornate golden belt & buckle -->
+        <rect x="31" y="66" width="32" height="10" rx="2" fill="#451a03" stroke="#d97706" stroke-width="1"/>
+        <circle cx="42" cy="71" r="6.5" fill="url(#goldArmor)" stroke="#fef08a" stroke-width="0.9"/>
+        <circle cx="42" cy="71" r="2.8" fill="#78350f" opacity="0.6"/>
+
+        <!-- Flowing white hair & beard -->
+        <path d="M34 22 C32 10 42 4 50 6 C58 6 64 12 66 26 C62 34 52 38 42 36 C34 34 30 28 34 22 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="0.9"/>
+        <!-- Face -->
+        <ellipse cx="48" cy="20" rx="7.5" ry="9" fill="url(#zeusSkin)"/>
+        <!-- Thick white beard covering chin & chest -->
+        <path d="M36 22 C38 30 42 44 48 48 C56 44 60 32 58 22 C54 24 44 24 36 22 Z" fill="#f8fafc" stroke="#94a3b8" stroke-width="0.8"/>
+        <path d="M42 26 L44 38 M48 27 L48 42 M53 26 L51 37" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round"/>
+        <!-- Stern eyes & brows -->
+        <path d="M43 17 L47 18 M50 18 L54 17" stroke="#475569" stroke-width="1.2" stroke-linecap="round"/>
+        <circle cx="45" cy="19.5" r="0.9" fill="#0f172a"/>
+        <circle cx="51.5" cy="19.5" r="0.9" fill="#0f172a"/>
+        <!-- Gold headband / laurels -->
+        <path d="M39 14 Q48 9 57 14" fill="none" stroke="url(#goldArmor)" stroke-width="2.6" stroke-linecap="round"/>
+
+        <!-- Glowing golden-white lightning bolt held diagonally across chest -->
+        <g>
+          <line x1="8" y1="8" x2="112" y2="88" stroke="#facc15" stroke-width="10" stroke-linecap="round" opacity="0.32"/>
+          <polygon points="6,6 32,22 25,29 56,42 48,49 82,66 74,73 114,90 76,60 84,54 50,36 58,29 28,16 35,10" fill="url(#boltGlow)" stroke="#fef9c3" stroke-width="1.1" stroke-linejoin="round"/>
+          <!-- Outer electric sparks -->
+          <path d="M22 24 L14 32 M44 48 L36 60 M68 52 L78 44 M18 68 L12 80" fill="none" stroke="#fef08a" stroke-width="1.4" stroke-linecap="round" opacity="0.9"/>
+        </g>
+      </svg>
+    `);
+
+    const SMALL_BILLS_SVG_DATA_URI = `data:image/svg+xml;utf8,` + encodeURIComponent(`
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+        <defs>
+          <linearGradient id="wallGrey" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#c8cbd0"/>
+            <stop offset="60%" stop-color="#b4b8be"/>
+            <stop offset="100%" stop-color="#9fa4ab"/>
+          </linearGradient>
+          <linearGradient id="billTan" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#ded6c1"/>
+            <stop offset="55%" stop-color="#c9bea4"/>
+            <stop offset="100%" stop-color="#b2a58b"/>
+          </linearGradient>
+          <linearGradient id="billPink" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#dfd5dc"/>
+            <stop offset="50%" stop-color="#c9b4bf"/>
+            <stop offset="100%" stop-color="#ab929f"/>
+          </linearGradient>
+          <linearGradient id="billGreen" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#d4dad2"/>
+            <stop offset="55%" stop-color="#b7c2b6"/>
+            <stop offset="100%" stop-color="#9ba89a"/>
+          </linearGradient>
+          <linearGradient id="handSkin" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#e8c3b0"/>
+            <stop offset="55%" stop-color="#d4a38c"/>
+            <stop offset="100%" stop-color="#b58168"/>
+          </linearGradient>
+        </defs>
+
+        <!-- Plain light grey wall background -->
+        <rect width="120" height="120" fill="url(#wallGrey)"/>
+        <line x1="6" y1="0" x2="6" y2="120" stroke="#7c828a" stroke-width="0.9" opacity="0.5"/>
+
+        <!-- Fan of worn Vietnamese small-denomination banknotes (1000/2000 VND style) -->
+        <!-- Bill 1 (bottom-left, greenish-grey) -->
+        <g transform="translate(40, 72) rotate(-72)">
+          <rect x="-24" y="-42" width="48" height="84" rx="2" fill="url(#billGreen)" stroke="#6d786b" stroke-width="1"/>
+          <rect x="-19" y="-36" width="38" height="72" fill="none" stroke="#5b6659" stroke-width="0.8" stroke-dasharray="2 1.2"/>
+          <line x1="-14" y1="-22" x2="14" y2="-22" stroke="#5b6659" stroke-width="0.7" opacity="0.7"/>
+          <line x1="-14" y1="0" x2="14" y2="0" stroke="#5b6659" stroke-width="0.7" opacity="0.7"/>
+          <line x1="-14" y1="22" x2="14" y2="22" stroke="#5b6659" stroke-width="0.7" opacity="0.7"/>
+          <circle cx="0" cy="0" r="10" fill="none" stroke="#6d5d5f" stroke-width="0.8" opacity="0.5"/>
+        </g>
+
+        <!-- Bill 2 (mid-left, muted tan) -->
+        <g transform="translate(46, 62) rotate(-46)">
+          <rect x="-24" y="-42" width="48" height="84" rx="2" fill="url(#billTan)" stroke="#8c7e65" stroke-width="1"/>
+          <rect x="-19" y="-36" width="38" height="72" fill="none" stroke="#73654e" stroke-width="0.8" stroke-dasharray="2 1"/>
+          <path d="M-12 -18 Q0 -26 12 -18 Q0 -10 -12 -18 Z" fill="#8f7d69" opacity="0.45"/>
+          <line x1="-14" y1="6" x2="14" y2="6" stroke="#73654e" stroke-width="0.8" opacity="0.6"/>
+          <line x1="-14" y1="14" x2="14" y2="14" stroke="#73654e" stroke-width="0.7" opacity="0.5"/>
+          <circle cx="10" cy="-26" r="4.5" fill="none" stroke="#6e5a47" stroke-width="0.8" opacity="0.7"/>
+        </g>
+
+        <!-- Bill 3 (upper-mid, dusty pink/tan) -->
+        <g transform="translate(55, 56) rotate(-26)">
+          <rect x="-24" y="-42" width="48" height="84" rx="2" fill="url(#billPink)" stroke="#8a7480" stroke-width="1"/>
+          <rect x="-19" y="-36" width="38" height="72" fill="none" stroke="#6b5862" stroke-width="0.8"/>
+          <line x1="-14" y1="-20" x2="14" y2="-20" stroke="#6b5862" stroke-width="0.7" opacity="0.6"/>
+          <line x1="-14" y1="-12" x2="14" y2="-12" stroke="#6b5862" stroke-width="0.7" opacity="0.5"/>
+          <path d="M-10 4 L10 4 L6 24 L-6 24 Z" fill="#7d626e" opacity="0.4"/>
+        </g>
+
+        <!-- Bill 4 (center, light tan-green) -->
+        <g transform="translate(65, 52) rotate(-8)">
+          <rect x="-24" y="-42" width="48" height="84" rx="2" fill="url(#billTan)" stroke="#827862" stroke-width="1"/>
+          <rect x="-19" y="-36" width="38" height="72" fill="none" stroke="#5f6659" stroke-width="0.8" stroke-dasharray="2 1"/>
+          <line x1="-14" y1="-26" x2="14" y2="-26" stroke="#5f6659" stroke-width="0.8" opacity="0.7"/>
+          <line x1="-14" y1="-18" x2="14" y2="-18" stroke="#5f6659" stroke-width="0.6" opacity="0.6"/>
+          <rect x="-13" y="-6" width="26" height="22" fill="none" stroke="#6b5e4c" stroke-width="0.7" opacity="0.55"/>
+        </g>
+
+        <!-- Bill 5 (right-center, dusty purple/pink) -->
+        <g transform="translate(74, 52) rotate(8)">
+          <rect x="-24" y="-42" width="48" height="84" rx="2" fill="url(#billPink)" stroke="#826c79" stroke-width="1"/>
+          <rect x="-19" y="-36" width="38" height="72" fill="none" stroke="#664f5c" stroke-width="0.8"/>
+          <circle cx="0" cy="-12" r="9" fill="#856878" opacity="0.35"/>
+          <line x1="-14" y1="8" x2="14" y2="8" stroke="#664f5c" stroke-width="0.8" opacity="0.65"/>
+          <line x1="-14" y1="16" x2="14" y2="16" stroke="#664f5c" stroke-width="0.7" opacity="0.5"/>
+        </g>
+
+        <!-- Bill 6 (frontmost right, worn 2000 VND style dusty pink/purple) -->
+        <g transform="translate(82, 54) rotate(18)">
+          <rect x="-23" y="-42" width="46" height="84" rx="2" fill="url(#billPink)" stroke="#7a6370" stroke-width="1.2"/>
+          <rect x="-18" y="-36" width="36" height="72" fill="none" stroke="#5e4954" stroke-width="0.9" stroke-dasharray="1.8 1"/>
+          <!-- Fine ornate border & decorative lines -->
+          <rect x="-16" y="-34" width="32" height="68" fill="none" stroke="#8a7480" stroke-width="0.5" opacity="0.7"/>
+          <circle cx="11" cy="-27" r="4.5" fill="none" stroke="#7d4a5e" stroke-width="1" opacity="0.75"/>
+          <circle cx="-11" cy="27" r="4" fill="none" stroke="#5e4954" stroke-width="0.9" opacity="0.7"/>
+          <!-- Center muted illustration motif -->
+          <path d="M-12 -14 C-6 -22 6 -22 12 -14 C8 -2 4 12 0 20 C-4 12 -8 -2 -12 -14 Z" fill="#7c6370" opacity="0.38"/>
+          <path d="M-13 6 L13 6 M-13 11 L13 11 M-13 16 L13 16" stroke="#5e4954" stroke-width="0.7" opacity="0.6"/>
+          <line x1="-13" y1="-22" x2="-2" y2="-22" stroke="#4a5f75" stroke-width="0.8" opacity="0.65"/>
+        </g>
+
+        <!-- Hand (bottom right) holding the fan of bills -->
+        <g>
+          <!-- Palm & wrist entering from bottom-right corner -->
+          <path d="M74 122 C74 106 82 94 94 86 C104 78 114 78 122 86 L122 122 Z" fill="url(#handSkin)" stroke="#9e6d56" stroke-width="1"/>
+          <!-- Thumb pressing across the frontmost banknote -->
+          <path d="M68 62 C72 56 80 58 88 66 C98 76 106 86 102 94 C94 94 82 84 72 74 C67 69 66 65 68 62 Z" fill="url(#handSkin)" stroke="#9e6d56" stroke-width="1"/>
+          <!-- Subtle thumbnail highlight -->
+          <ellipse cx="73" cy="64" rx="4.5" ry="2.8" transform="rotate(38 73 64)" fill="#f2d5c9" stroke="#b58168" stroke-width="0.6" opacity="0.85"/>
+          <!-- Soft knuckle/palm crease -->
+          <path d="M90 82 Q100 88 106 100" fill="none" stroke="#9e6d56" stroke-width="1" stroke-linecap="round" opacity="0.5"/>
+        </g>
+      </svg>
+    `);
+
+    const TIGER_BEER_SVG_DATA_URI = `data:image/svg+xml;utf8,` + encodeURIComponent(`
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+        <defs>
+          <linearGradient id="tbTop" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#0b5fb8"/>
+            <stop offset="100%" stop-color="#003578"/>
+          </linearGradient>
+          <linearGradient id="tbLeft" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#084f9e"/>
+            <stop offset="100%" stop-color="#002b63"/>
+          </linearGradient>
+          <linearGradient id="tbRight" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#003b82"/>
+            <stop offset="100%" stop-color="#001f4a"/>
+          </linearGradient>
+          <linearGradient id="tbGold" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#fde047"/>
+            <stop offset="50%" stop-color="#f97316"/>
+            <stop offset="100%" stop-color="#ea580c"/>
+          </linearGradient>
+          <linearGradient id="tbCan" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#cbd5e1"/>
+            <stop offset="28%" stop-color="#ffffff"/>
+            <stop offset="55%" stop-color="#0284c7"/>
+            <stop offset="85%" stop-color="#0369a1"/>
+            <stop offset="100%" stop-color="#94a3b8"/>
+          </linearGradient>
+        </defs>
+
+        <!-- Clean white background -->
+        <rect width="120" height="120" fill="#ffffff"/>
+
+        <!-- Subtle soft drop shadow underneath carton -->
+        <ellipse cx="60" cy="95" rx="50" ry="11" fill="#0f172a" opacity="0.18"/>
+        <polygon points="8,76 74,98 112,77 48,62" fill="#0f172a" opacity="0.14"/>
+
+        <!-- 3D Isometric Tiger Beer Carton -->
+        <!-- Top face -->
+        <polygon points="8,36 46,19 112,35 74,56" fill="url(#tbTop)" stroke="#00224d" stroke-width="1" stroke-linejoin="round"/>
+        <!-- Front-left face -->
+        <polygon points="8,36 74,56 74,94 8,72" fill="url(#tbLeft)" stroke="#00224d" stroke-width="1" stroke-linejoin="round"/>
+        <!-- Right side face -->
+        <polygon points="74,56 112,35 112,73 74,94" fill="url(#tbRight)" stroke="#001a3d" stroke-width="1" stroke-linejoin="round"/>
+
+        <!-- Orange-gold curved trim accents -->
+        <path d="M10 42 Q26 28 46 21" fill="none" stroke="url(#tbGold)" stroke-width="2.2"/>
+        <path d="M36 45 Q66 36 106 36" fill="none" stroke="url(#tbGold)" stroke-width="1.8"/>
+        <path d="M40 81 Q56 80 72 88" fill="none" stroke="url(#tbGold)" stroke-width="2"/>
+        <path d="M76 89 Q92 66 110 42" fill="none" stroke="url(#tbGold)" stroke-width="2"/>
+
+        <!-- White bottom accent strip on front/right edge -->
+        <polygon points="74,89 111,68 111,73 74,94" fill="#e2e8f0" opacity="0.88"/>
+        <polygon points="44,84 74,94 74,87 48,79" fill="#f1f5f9" opacity="0.9"/>
+
+        <!-- Stylized roaring tiger on TOP face -->
+        <g transform="translate(38,31) rotate(8) skewX(-24)">
+          <ellipse cx="0" cy="0" rx="15" ry="9" fill="#f8fafc" stroke="#002b63" stroke-width="0.9"/>
+          <path d="M-12 -3 Q-6 -6 0 -2 Q6 -6 12 -3" fill="none" stroke="#f59e0b" stroke-width="2.2"/>
+          <path d="M-10 2 L-3 0 L-8 5 M10 2 L3 0 L8 5" fill="none" stroke="#002b63" stroke-width="1.8" stroke-linecap="round"/>
+          <ellipse cx="0" cy="3.5" rx="4" ry="2.2" fill="#002b63"/>
+        </g>
+
+        <!-- Stylized roaring tiger on FRONT-LEFT face -->
+        <g transform="translate(21,57) rotate(12)">
+          <path d="M-9 -12 C-2 -14 6 -10 8 -2 C9 6 6 14 2 18 L-6 15 C-10 6 -11 -4 -9 -12 Z" fill="#f8fafc" stroke="#002b63" stroke-width="1"/>
+          <path d="M-7 -8 L-2 -6 L-6 -2 M6 -6 L2 -4 L6 0" fill="none" stroke="#f59e0b" stroke-width="1.8" stroke-linecap="round"/>
+          <path d="M-5 2 L-1 4 M5 2 L1 4 M-3 8 L2 8" fill="none" stroke="#002b63" stroke-width="1.6" stroke-linecap="round"/>
+          <!-- Roaring mouth -->
+          <path d="M-4 6 L4 6 L2 12 L-2 12 Z" fill="#002b63"/>
+          <path d="M-2 7 L-1 9 M2 7 L1 9" stroke="#ffffff" stroke-width="1"/>
+          <!-- Ears -->
+          <circle cx="-6" cy="-12" r="2.2" fill="#f59e0b"/>
+          <circle cx="4" cy="-11" r="2.2" fill="#f59e0b"/>
+        </g>
+
+        <!-- Small silver-and-blue can graphic on front-left right edge -->
+        <g transform="translate(60,60)">
+          <rect x="0" y="0" width="12" height="28" rx="2.2" fill="url(#tbCan)" stroke="#475569" stroke-width="0.7"/>
+          <rect x="0" y="0" width="12" height="3.2" rx="1" fill="#e2e8f0"/>
+          <rect x="0" y="24.8" width="12" height="3.2" rx="1" fill="#cbd5e1"/>
+          <rect x="1" y="13" width="10" height="4.5" fill="#003578" opacity="0.8"/>
+          <text x="6" y="16.8" text-anchor="middle" font-size="3.6" font-weight="900" fill="#fb923c" font-family="Inter, sans-serif">Tiger</text>
+        </g>
+
+        <!-- Bold orange 'Tiger' wordmark on TOP face -->
+        <g transform="translate(76,39) rotate(13) skewX(-28)">
+          <text x="0" y="0" text-anchor="middle" font-size="11.5" font-weight="900" fill="#fb923c" stroke="#431407" stroke-width="0.7" paint-order="stroke" font-family="Space Grotesk, Inter, sans-serif">Tiger</text>
+        </g>
+        <g transform="translate(62,45) rotate(15) skewX(-22)">
+          <text x="0" y="0" text-anchor="middle" font-size="3.9" font-weight="800" fill="#ffffff" letter-spacing="0.4" font-family="Inter, sans-serif">LAGER BEER</text>
+        </g>
+
+        <!-- Bold orange 'Tiger' wordmark on FRONT-LEFT face -->
+        <g transform="translate(45,65) rotate(17)">
+          <text x="0" y="0" text-anchor="middle" font-size="12.5" font-weight="900" fill="#fb923c" stroke="#1e1b4b" stroke-width="1.2" paint-order="stroke" font-family="Space Grotesk, Inter, sans-serif">Tiger</text>
+          <text x="0" y="8" text-anchor="middle" font-size="3.8" font-weight="800" fill="#ffffff" letter-spacing="0.4" font-family="Inter, sans-serif">LAGER BEER</text>
+        </g>
+
+        <!-- Right side face 'Tiger' wordmark & small tiger badge -->
+        <g transform="translate(95,67) rotate(-28)">
+          <text x="0" y="0" text-anchor="middle" font-size="9.5" font-weight="900" fill="#fb923c" stroke="#1e1b4b" stroke-width="0.9" paint-order="stroke" font-family="Space Grotesk, Inter, sans-serif">Tiger</text>
+        </g>
+        <g transform="translate(94,52) rotate(-24)">
+          <circle cx="0" cy="0" r="6" fill="#f8fafc" stroke="#f59e0b" stroke-width="1.1"/>
+          <path d="M-3 -1 L3 -1 M-2 2 L2 2" stroke="#002b63" stroke-width="1.3" stroke-linecap="round"/>
+        </g>
+      </svg>
+    `);
+
+    const BO_FLAG_SVG_DATA_URI = `data:image/svg+xml;utf8,` + encodeURIComponent(`
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" preserveAspectRatio="none">
+        <rect x="0" y="0" width="120" height="17.2" fill="#FF0000"/>
+        <rect x="0" y="17.1" width="120" height="17.2" fill="#FF8C00"/>
+        <rect x="0" y="34.2" width="120" height="17.2" fill="#FFFF00"/>
+        <rect x="0" y="51.4" width="120" height="17.2" fill="#008000"/>
+        <rect x="0" y="68.5" width="120" height="17.2" fill="#00CED1"/>
+        <rect x="0" y="85.7" width="120" height="17.2" fill="#2B0080"/>
+        <rect x="0" y="102.8" width="120" height="17.2" fill="#990099"/>
+      </svg>
+    `);
+
+    const GOLD_BARS_SVG_DATA_URI = `data:image/svg+xml;utf8,` + encodeURIComponent(`
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+        <defs>
+          <linearGradient id="goldTop" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#fff3a8"/>
+            <stop offset="32%" stop-color="#ffd700"/>
+            <stop offset="70%" stop-color="#d4a017"/>
+            <stop offset="100%" stop-color="#8b6508"/>
+          </linearGradient>
+          <linearGradient id="goldTopBright" x1="10%" y1="0%" x2="85%" y2="100%">
+            <stop offset="0%" stop-color="#fff3a8"/>
+            <stop offset="25%" stop-color="#ffd700"/>
+            <stop offset="55%" stop-color="#fff3a8"/>
+            <stop offset="82%" stop-color="#d4a017"/>
+            <stop offset="100%" stop-color="#8b6508"/>
+          </linearGradient>
+          <linearGradient id="goldSideDark" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#d4a017"/>
+            <stop offset="45%" stop-color="#8b6508"/>
+            <stop offset="100%" stop-color="#5c3d00"/>
+          </linearGradient>
+          <linearGradient id="goldFrontBevel" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#ffd700"/>
+            <stop offset="35%" stop-color="#d4a017"/>
+            <stop offset="100%" stop-color="#5c3d00"/>
+          </linearGradient>
+          <linearGradient id="goldEndFace" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#8b6508"/>
+            <stop offset="40%" stop-color="#d4a017"/>
+            <stop offset="100%" stop-color="#5c3d00"/>
+          </linearGradient>
+        </defs>
+
+        <!-- Solid pure black background -->
+        <rect width="120" height="120" fill="#000000"/>
+
+        <!-- Bottom Gold Bullion Bar (angled bottom-left to right) -->
+        <g>
+          <!-- Left-front beveled side -->
+          <polygon points="10,94 16,74 49,85 52,108" fill="url(#goldFrontBevel)" stroke="#5c3d00" stroke-width="0.9" stroke-linejoin="round"/>
+          <!-- Right long beveled side -->
+          <polygon points="49,85 104,58 106,74 52,108" fill="url(#goldSideDark)" stroke="#5c3d00" stroke-width="0.9" stroke-linejoin="round"/>
+          <!-- Top glossy face -->
+          <polygon points="16,74 62,48 104,58 49,85" fill="url(#goldTop)" stroke="#fff3a8" stroke-width="0.9" stroke-linejoin="round"/>
+          <!-- Specular sheen on bottom bar -->
+          <polygon points="22,74 56,55 68,58 34,77" fill="#fff3a8" opacity="0.35"/>
+          <!-- Contact shadow cast by top bar -->
+          <polygon points="36,63 72,50 92,62 60,79" fill="#000000" opacity="0.42"/>
+        </g>
+
+        <!-- Top Gold Bullion Bar (stacked crosswise from top-left to bottom-right) -->
+        <g>
+          <!-- Left long beveled side -->
+          <polygon points="16,42 22,22 72,56 71,79" fill="url(#goldSideDark)" stroke="#5c3d00" stroke-width="1" stroke-linejoin="round"/>
+          <!-- Bottom-right front end beveled face -->
+          <polygon points="72,56 102,42 108,65 71,79" fill="url(#goldEndFace)" stroke="#5c3d00" stroke-width="1" stroke-linejoin="round"/>
+          <!-- Inner metallic glint on end face -->
+          <polygon points="75,58 99,47 104,63 74,75" fill="#ffd700" opacity="0.28"/>
+          <!-- Top glossy surface -->
+          <polygon points="22,22 50,12 102,42 72,56" fill="url(#goldTopBright)" stroke="#fff3a8" stroke-width="1" stroke-linejoin="round"/>
+          <!-- Crisp specular edge highlight -->
+          <line x1="22" y1="22" x2="72" y2="56" stroke="#fff3a8" stroke-width="1.3" opacity="0.9"/>
+          <line x1="72" y1="56" x2="102" y2="42" stroke="#fff3a8" stroke-width="1.1" opacity="0.75"/>
+
+          <!-- Embossed stamp text on top bar surface -->
+          <g transform="translate(59,34) rotate(32.5) skewX(-24)">
+            <text x="0" y="-11" text-anchor="middle" font-size="4.6" font-weight="900" fill="#5c3d00" stroke="#fff3a8" stroke-width="0.25" letter-spacing="0.4" font-family="Space Grotesk, Inter, sans-serif">999.9</text>
+            <text x="0" y="-6.2" text-anchor="middle" font-size="3.6" font-weight="800" fill="#8b6508" letter-spacing="0.6" font-family="Space Grotesk, Inter, sans-serif">FINE</text>
+            <text x="0" y="-0.2" text-anchor="middle" font-size="7.2" font-weight="900" fill="#5c3d00" stroke="#fff3a8" stroke-width="0.35" letter-spacing="0.8" font-family="Space Grotesk, Inter, sans-serif">GOLD</text>
+            <text x="0" y="6.8" text-anchor="middle" font-size="3.3" font-weight="800" fill="#8b6508" letter-spacing="0.4" font-family="Inter, sans-serif">NET WT</text>
+            <text x="0" y="12.2" text-anchor="middle" font-size="4.8" font-weight="900" fill="#5c3d00" stroke="#fff3a8" stroke-width="0.25" letter-spacing="0.3" font-family="Space Grotesk, Inter, sans-serif">200g</text>
+          </g>
+
+          <!-- Small embossed assay mark line near front edge -->
+          <g transform="translate(76,45) rotate(32.5) skewX(-24)">
+            <rect x="-10" y="-1.5" width="20" height="3" rx="0.5" fill="none" stroke="#8b6508" stroke-width="0.6" opacity="0.8"/>
+          </g>
+        </g>
+      </svg>
+    `);
+
+    const LIGHTNING_SVG_DATA_URI = `data:image/svg+xml;utf8,` + encodeURIComponent(`
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+        <defs>
+          <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#0b2a8a"/>
+            <stop offset="45%" stop-color="#0a2472"/>
+            <stop offset="80%" stop-color="#051347"/>
+            <stop offset="100%" stop-color="#030e3d"/>
+          </linearGradient>
+          <radialGradient id="cloudGlow" cx="62%" cy="14%" r="48%">
+            <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+            <stop offset="30%" stop-color="#bae6fd" stop-opacity="0.7"/>
+            <stop offset="62%" stop-color="#1a4cd8" stop-opacity="0.35"/>
+            <stop offset="100%" stop-color="#030e3d" stop-opacity="0"/>
+          </radialGradient>
+          <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+            <feGaussianBlur stdDeviation="2.4" result="coloredBlur"/>
+            <feMerge>
+              <feMergeNode in="coloredBlur"/>
+              <feMergeNode in="SourceGraphic"/>
+            </feMerge>
+          </filter>
+          <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+            <feGaussianBlur stdDeviation="4.5" result="blur"/>
+            <feMerge>
+              <feMergeNode in="blur"/>
+              <feMergeNode in="SourceGraphic"/>
+            </feMerge>
+          </filter>
+        </defs>
+
+        <!-- Deep cobalt / navy night sky background -->
+        <rect width="120" height="120" fill="url(#skyGrad)"/>
+
+        <!-- Luminous storm cloud glow at the top -->
+        <ellipse cx="64" cy="14" rx="52" ry="26" fill="url(#cloudGlow)"/>
+        <ellipse cx="78" cy="12" rx="34" ry="14" fill="#e0f2fe" opacity="0.55" filter="url(#softGlow)"/>
+        <ellipse cx="60" cy="16" rx="22" ry="9" fill="#ffffff" opacity="0.88" filter="url(#softGlow)"/>
+
+        <!-- Outer atmospheric cyan glow around main bolt -->
+        <g fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.55" filter="url(#softGlow)">
+          <path d="M62 14 L74 30 L84 44 L86 58 L91 72 L89 88 L88 104 L91 120" stroke="#38bdf8" stroke-width="8"/>
+          <path d="M26 12 L24 28 L18 42 L11 52" stroke="#38bdf8" stroke-width="2.5"/>
+        </g>
+
+        <!-- Fine branching tendrils (cyan) -->
+        <g fill="none" stroke="#bae6fd" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" filter="url(#glow)">
+          <!-- Left secondary bolt -->
+          <path d="M26 11 L24 20 L25 27 L21 35 L16 42 L9 50" stroke-width="1.35"/>
+          <path d="M21 35 L19 42" stroke-width="0.7"/>
+          <path d="M24 20 L18 23" stroke-width="0.6"/>
+
+          <!-- Left-center branching arcs -->
+          <path d="M62 24 L50 38 L44 50 L36 62 L24 72 L16 80" stroke-width="1.15"/>
+          <path d="M44 50 L41 64 L36 78 L30 92" stroke-width="0.85"/>
+          <path d="M50 38 L42 40 L37 46" stroke-width="0.75"/>
+          <path d="M36 62 L32 68 L28 76" stroke-width="0.65"/>
+
+          <!-- Center-downward branching tendrils -->
+          <path d="M72 32 L66 48 L60 66 L54 84 L48 102 L42 118" stroke-width="1.1"/>
+          <path d="M60 66 L52 74 L46 84" stroke-width="0.75"/>
+          <path d="M66 48 L69 62 L66 78 L62 96 L58 112" stroke-width="0.9"/>
+          <path d="M66 78 L72 90 L70 104" stroke-width="0.7"/>
+
+          <!-- Upper right delicate branches -->
+          <path d="M74 18 L86 22 L96 28 L104 38" stroke-width="0.9"/>
+          <path d="M79 34 L89 40 L94 48" stroke-width="0.8"/>
+          <path d="M86 58 L98 70 L106 84 L112 96" stroke-width="0.95"/>
+          <path d="M98 70 L95 82 L100 94" stroke-width="0.7"/>
+          <path d="M89 88 L97 98 L104 112" stroke-width="0.85"/>
+          <path d="M88 100 L82 110 L76 118" stroke-width="0.75"/>
+          <path d="M54 84 L44 92 L38 104" stroke-width="0.65"/>
+        </g>
+
+        <!-- Primary bright white lightning bolt core -->
+        <g fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)">
+          <path d="M62 12 L70 24 L79 35 L85 45 L84 54 L88 64 L90 74 L86 84 L89 96 L86 108 L88 120" stroke="#ffffff" stroke-width="3.2"/>
+          <path d="M79 35 L73 48 L75 62 L73 78 L76 92 L72 108" stroke="#e0f2fe" stroke-width="1.6"/>
+          <path d="M60 12 L52 22 L42 26" stroke="#e0f2fe" stroke-width="1.1"/>
+        </g>
+      </svg>
+    `);
+
+    const GIGACHAD_SVG_DATA_URI = `data:image/svg+xml;utf8,` + encodeURIComponent(`
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+        <defs>
+          <radialGradient id="chadBg" cx="55%" cy="35%" r="75%">
+            <stop offset="0%" stop-color="#52525b"/>
+            <stop offset="55%" stop-color="#3f3f46"/>
+            <stop offset="100%" stop-color="#18181b"/>
+          </radialGradient>
+          <linearGradient id="chadSkin" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#a1a1aa"/>
+            <stop offset="45%" stop-color="#71717a"/>
+            <stop offset="85%" stop-color="#3f3f46"/>
+            <stop offset="100%" stop-color="#18181b"/>
+          </linearGradient>
+          <linearGradient id="chadSkinLight" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#d4d4d8"/>
+            <stop offset="55%" stop-color="#8b8b93"/>
+            <stop offset="100%" stop-color="#3f3f46"/>
+          </linearGradient>
+          <linearGradient id="chadHair" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#52525b"/>
+            <stop offset="40%" stop-color="#18181b"/>
+            <stop offset="100%" stop-color="#09090b"/>
+          </linearGradient>
+        </defs>
+
+        <!-- Monochrome dark gray studio gradient background -->
+        <rect width="120" height="120" fill="url(#chadBg)"/>
+
+        <!-- Muscular trapezius, shoulders & chest -->
+        <path d="M-2 122 C12 104 34 94 52 90 C62 84 68 74 72 68 L84 68 C88 78 98 86 122 96 L122 122 Z" fill="url(#chadSkin)"/>
+        <path d="M6 122 C24 108 42 102 64 100 C84 98 104 106 122 118" fill="none" stroke="#18181b" stroke-width="2.5" opacity="0.65"/>
+        <!-- Collarbone & shoulder highlight -->
+        <path d="M24 114 Q48 102 72 106 Q92 100 114 106" fill="none" stroke="#d4d4d8" stroke-width="2.2" stroke-linecap="round" opacity="0.38"/>
+
+        <!-- Thick muscular neck & tendons -->
+        <path d="M52 72 L86 68 L94 94 L50 96 Z" fill="url(#chadSkin)"/>
+        <path d="M57 76 L64 98 M68 74 L74 96" stroke="#18181b" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
+        <path d="M62 76 L68 94" stroke="#a1a1aa" stroke-width="2" stroke-linecap="round" opacity="0.45"/>
+
+        <!-- Head & chiseled face silhouette (facing slightly left) -->
+        <path d="M40 24 C42 12 56 8 72 12 C84 15 90 26 88 42 L84 62 C78 72 62 80 48 80 C38 80 36 72 38 62 L38 48 C35 42 36 32 40 24 Z" fill="url(#chadSkinLight)" stroke="#18181b" stroke-width="1"/>
+
+        <!-- Slicked-back dark hair -->
+        <path d="M41 24 C44 10 58 6 73 9 C84 12 91 22 89 38 C86 35 84 31 82 32 C79 25 74 20 64 19 C54 18 46 21 41 24 Z" fill="url(#chadHair)"/>
+        <path d="M48 15 Q62 11 76 16 M52 19 Q66 15 80 22 M58 12 Q70 10 82 18" fill="none" stroke="#a1a1aa" stroke-width="1.2" stroke-linecap="round" opacity="0.45"/>
+
+        <!-- Right ear -->
+        <path d="M84 36 C91 34 94 42 88 52 C85 55 81 54 81 49 Z" fill="url(#chadSkin)" stroke="#18181b" stroke-width="1"/>
+        <path d="M85 41 C88 41 88 47 84 49" fill="none" stroke="#18181b" stroke-width="1.3" stroke-linecap="round"/>
+
+        <!-- Prominent forehead & brow highlight -->
+        <path d="M42 26 Q56 20 72 25 L68 35 Q54 31 40 36 Z" fill="#d4d4d8" opacity="0.32"/>
+
+        <!-- Thick angled eyebrows -->
+        <path d="M36 34 L46 31 L48 35 L36 37 Z" fill="#18181b"/>
+        <path d="M49 32 L68 29 L70 33 L50 36 Z" fill="#18181b"/>
+
+        <!-- Deep-set squinting confident eyes -->
+        <g>
+          <ellipse cx="42" cy="39" rx="4.2" ry="2.2" fill="#09090b"/>
+          <circle cx="41.5" cy="39" r="1.2" fill="#d4d4d8" opacity="0.65"/>
+          <ellipse cx="58" cy="37" rx="5" ry="2.4" fill="#09090b"/>
+          <circle cx="57" cy="37" r="1.3" fill="#d4d4d8" opacity="0.65"/>
+          <!-- Under-eye shadow -->
+          <path d="M51 41 Q58 43 66 40" fill="none" stroke="#18181b" stroke-width="1.2" opacity="0.5"/>
+        </g>
+
+        <!-- Sharp sculpted nose -->
+        <path d="M46 36 L39 50 L49 52" fill="none" stroke="#18181b" stroke-width="1.6" stroke-linejoin="round"/>
+        <path d="M46 37 L42 49" stroke="#e4e4e7" stroke-width="1.8" stroke-linecap="round" opacity="0.65"/>
+
+        <!-- High prominent cheekbone highlight -->
+        <path d="M50 48 Q64 46 74 44 L72 52 Q60 54 50 56 Z" fill="#e4e4e7" opacity="0.28"/>
+
+        <!-- Thick dark beard, mustache & sharp chiseled jawline -->
+        <path d="M84 44 C82 54 81 66 74 72 C64 78 52 82 42 80 C37 78 36 72 38 64 L36 54 L46 52 L56 54 L66 54 L76 48 L84 44 Z" fill="url(#chadHair)"/>
+        <!-- Mustache contour -->
+        <path d="M36 56 Q46 51 58 55 Q46 58 36 59 Z" fill="#09090b"/>
+        <!-- Beard texture highlights -->
+        <path d="M46 66 L50 76 M56 64 L60 74 M66 60 L70 69 M75 54 L78 63" stroke="#52525b" stroke-width="1.4" stroke-linecap="round" opacity="0.55"/>
+
+        <!-- Confident wide smiling grin (bright white teeth) -->
+        <path d="M40 60 Q50 57 60 58 Q56 65 44 65 Q39 64 40 60 Z" fill="#e4e4e7" stroke="#18181b" stroke-width="1.2"/>
+        <!-- Subtle tooth divider lines -->
+        <path d="M44 59 L44 64 M48 58.5 L48 64 M52 58.5 L52 63.5 M56 58.5 L56 62.5" stroke="#71717a" stroke-width="0.7" opacity="0.7"/>
+        <!-- Chin highlight beneath lower lip -->
+        <path d="M42 68 Q50 70 58 67" fill="none" stroke="#71717a" stroke-width="1.2" stroke-linecap="round" opacity="0.6"/>
+      </svg>
+    `);
+
+    const PLAYERS = [
+      { name: 'Ken',        sho: 99, pas: 99, def: 99, dri: 99, phy: 99, spe: 99, ovr: 99, avatar: TOOTHPICK_SVG_DATA_URI, avatarBg: '#f8fafc', avatarFallback: '?' },
+      { name: 'Móp',        sho: 86, pas: 88, def: 79, dri: 91, phy: 80, spe: 80, ovr: 84, avatar: DENTED_DOLL_SVG_DATA_URI, avatarBg: '#24110c', avatarFallback: '?' },
+      { name: 'Bigbun',     sho: 84, pas: 80, def: 79, dri: 90, phy: 80, spe: 92, ovr: 84 },
+      { name: 'Bin anh',    sho: 83, pas: 85, def: 82, dri: 82, phy: 81, spe: 85, ovr: 83, avatar: GREEN_BINS_SVG_DATA_URI, avatarBg: '#87827b', avatarFallback: '?' },
+      { name: 'Bo',         sho: 83, pas: 88, def: 82, dri: 80, phy: 81, spe: 85, ovr: 83, avatar: BO_FLAG_SVG_DATA_URI, avatarBg: '#2B0080', avatarFallback: '?' },
+      { name: 'Trung niên', sho: 83, pas: 83, def: 79, dri: 88, phy: 79, spe: 83, ovr: 82, avatar: GIGACHAD_SVG_DATA_URI, avatarBg: '#27272a', avatarFallback: '?' },
+      { name: 'Gold',       sho: 81, pas: 82, def: 82, dri: 79, phy: 80, spe: 89, ovr: 82, avatar: GOLD_BARS_SVG_DATA_URI, avatarBg: '#000000', avatarFallback: '?' },
+      { name: 'Sâm',        sho: 84, pas: 83, def: 79, dri: 85, phy: 84, spe: 82, ovr: 82, avatar: LIGHTNING_SVG_DATA_URI, avatarBg: '#030e3d', avatarFallback: '?' },
+      { name: 'Tiền lẻ',    sho: 82, pas: 84, def: 80, dri: 84, phy: 79, spe: 80, ovr: 81, avatar: SMALL_BILLS_SVG_DATA_URI, avatarBg: '#b4b8be', avatarFallback: '?' },
+      { name: 'Bia',        sho: 81, pas: 81, def: 79, dri: 85, phy: 79, spe: 81, ovr: 81, avatar: TIGER_BEER_SVG_DATA_URI, avatarBg: '#ffffff', avatarFallback: '?' },
+      { name: 'Phế ko du',  sho: 79, pas: 80, def: 82, dri: 78, phy: 80, spe: 84, ovr: 80 },
+      { name: 'Duy Vạc',    sho: 81, pas: 80, def: 80, dri: 78, phy: 80, spe: 78, ovr: 80 },
+      { name: 'Khỉ',        sho: 79, pas: 80, def: 80, dri: 78, phy: 78, spe: 81, ovr: 79, avatar: MONKEY_SVG_DATA_URI, avatarBg: '#d9f99d', avatarFallback: '?' },
+      { name: 'Bin em',     sho: 79, pas: 81, def: 80, dri: 77, phy: 79, spe: 80, ovr: 79, avatar: TRASH_BIN_SVG_DATA_URI, avatarBg: '#ffffff', avatarFallback: '?' },
+      { name: 'Chép anh',   sho: 80, pas: 80, def: 77, dri: 78, phy: 79, spe: 80, ovr: 79, avatar: GOLDEN_CARP_SVG_DATA_URI, avatarBg: '#0b1208' },
+      { name: 'Thánh',      sho: 78, pas: 79, def: 85, dri: 77, phy: 83, spe: 79, ovr: 79, avatar: ZEUS_SVG_DATA_URI, avatarBg: '#e2e8f0', avatarFallback: '?' },
+      { name: 'Chép em',    sho: 77, pas: 78, def: 77, dri: 77, phy: 77, spe: 78, ovr: 77, avatar: CARP_SVG_DATA_URI },
+    ];
+
+    // Tabs (NO Offense; Physical replaces Offense)
+    const TABS = [
+      { id: 'ovr', label: 'Overall',  short: 'OVR' },
+      { id: 'sho', label: 'Shoot',    short: 'SHO' },
+      { id: 'def', label: 'Defense',  short: 'DEF' },
+      { id: 'pas', label: 'Pass',     short: 'PAS' },
+      { id: 'dri', label: 'Dribble',  short: 'DRI' },
+      { id: 'spe', label: 'Speed',    short: 'SPE' },
+      { id: 'phy', label: 'Physical', short: 'PHY' },
+    ];
+
+    const STAT_BADGES = [
+      { id: 'sho', short: 'SHO' },
+      { id: 'def', short: 'DEF' },
+      { id: 'pas', short: 'PAS' },
+      { id: 'dri', short: 'DRI' },
+      { id: 'spe', short: 'SPE' },
+      { id: 'phy', short: 'PHY' },
+    ];
+
+    const RANK_SCALE = [
+      { grade: 'S', range: '90 ~ 100' },
+      { grade: 'A', range: '80 ~ 89'  },
+      { grade: 'B', range: '70 ~ 79'  },
+      { grade: 'C', range: '60 ~ 69'  },
+      { grade: 'D', range: '50 ~ 59'  },
+      { grade: 'E', range: '40 ~ 49'  },
+      { grade: 'F', range: '30 ~ 39'  },
+      { grade: 'G', range: '0 ~ 29'   },
+    ];
+
+    // App State
+    let activeTab = 'ovr';
+    let searchQuery = '';
+
+    // =========================================================================
+    // 2. HELPERS
+    // =========================================================================
+    function getGrade(val) {
+      if (val >= 90) return 'S';
+      if (val >= 80) return 'A';
+      if (val >= 70) return 'B';
+      if (val >= 60) return 'C';
+      if (val >= 50) return 'D';
+      if (val >= 40) return 'E';
+      if (val >= 30) return 'F';
+      return 'G';
+    }
+
+    function getGradeBadgeClasses(grade) {
+      switch (grade) {
+        case 'S': return 'bg-yellow-500/20 text-yellow-300 border-yellow-500/40';
+        case 'A': return 'bg-sky-500/20 text-sky-300 border-sky-500/40';
+        case 'B': return 'bg-emerald-500/20 text-emerald-300 border-emerald-500/40';
+        case 'C': return 'bg-purple-500/20 text-purple-300 border-purple-500/40';
+        case 'D': return 'bg-orange-500/20 text-orange-300 border-orange-500/40';
+        default:  return 'bg-slate-600/25 text-slate-300 border-slate-500/40';
+      }
+    }
+
+    // =========================================================================
+    // 3. RENDER TABS
+    // =========================================================================
+    function renderTabs() {
+      const container = document.getElementById('tabsContainer');
+      container.innerHTML = TABS.map(tab => {
+        const isActive = tab.id === activeTab;
+        return `
+          <button
+            data-tab="${tab.id}"
+            class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition flex items-center gap-2 cursor-pointer ${
+              isActive
+                ? 'bg-sky-500 text-slate-950 shadow-lg shadow-sky-500/25'
+                : 'text-slate-300 hover:bg-slate-800 hover:text-white'
+            }"
+          >
+            <span>${tab.label}</span>
+            <span class="text-[10px] px-1.5 py-0.5 rounded font-mono ${
+              isActive ? 'bg-slate-950/20 text-slate-950' : 'bg-slate-800 text-slate-400'
+            }">${tab.short}</span>
+          </button>
+        `;
+      }).join('');
+
+      container.querySelectorAll('button').forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeTab = btn.dataset.tab;
+          renderTabs();
+          renderLeaderboard();
+        });
+      });
+    }
+
+    // =========================================================================
+    // 4. RENDER LEADERBOARD
+    // =========================================================================
+    function renderLeaderboard() {
+      const headerEl = document.getElementById('tableHeader');
+      const listEl = document.getElementById('leaderboardList');
+      const emptyEl = document.getElementById('emptyState');
+
+      const filtered = PLAYERS
+        .filter(p => p.name.toLowerCase().includes(searchQuery.trim().toLowerCase()))
+        .sort((a, b) => {
+          if (b[activeTab] !== a[activeTab]) return b[activeTab] - a[activeTab];
+          if (b.ovr !== a.ovr) return b.ovr - a.ovr;
+          return a.name.localeCompare(b.name, 'vi');
+        });
+
+      document.getElementById('playerCount').textContent = filtered.length;
+
+      // Table Header
+      if (activeTab === 'ovr') {
+        headerEl.innerHTML = `
+          <div class="col-span-1 text-center">#</div>
+          <div class="col-span-4">Cầu thủ</div>
+          <div class="col-span-1 text-center">OVR</div>
+          <div class="col-span-6 text-right pr-2">Chỉ số (SHO / DEF / PAS / DRI / SPE / PHY)</div>
+        `;
+      } else {
+        const activeMeta = TABS.find(t => t.id === activeTab);
+        headerEl.innerHTML = `
+          <div class="col-span-1 text-center">#</div>
+          <div class="col-span-5">Cầu thủ</div>
+          <div class="col-span-2 text-center">OVR</div>
+          <div class="col-span-4 text-right pr-4">${activeMeta.label} (${activeMeta.short})</div>
+        `;
+      }
+
+      if (filtered.length === 0) {
+        listEl.innerHTML = '';
+        emptyEl.classList.remove('hidden');
+        return;
+      }
+      emptyEl.classList.add('hidden');
+
+      listEl.innerHTML = filtered.map((player, index) => {
+        const rank = index + 1;
+        const rowRankClass =
+          rank === 1 ? 'rank-1-row' :
+          rank === 2 ? 'rank-2-row' :
+          rank === 3 ? 'rank-3-row' :
+          'bg-cardDark/90 border-borderDark hover:bg-cardHover hover:border-slate-600/80';
+
+        const medalClass =
+          rank === 1 ? 'medal-1' :
+          rank === 2 ? 'medal-2' :
+          rank === 3 ? 'medal-3' :
+          'bg-slate-800 text-slate-300 border border-slate-700';
+
+        const ovrGrade = getGrade(player.ovr);
+        const ovrBadgeClass = getGradeBadgeClasses(ovrGrade);
+
+        const avatarFrameClass =
+          rank === 1 ? 'border-yellow-400/70 text-yellow-300 bg-yellow-500/10' :
+          rank === 2 ? 'border-slate-300/70 text-slate-200 bg-slate-400/10' :
+          rank === 3 ? 'border-amber-500/70 text-amber-300 bg-amber-500/10' :
+          'border-slate-600 text-slate-300 bg-slate-800';
+
+        const avatarHtml = player.avatar
+          ? `<button
+              type="button"
+              aria-label="Xem evaluation của ${player.name}"
+              style="background-color: ${player.avatarBg || '#ffffff'};"
+              class="w-11 h-11 rounded-xl border-2 border-amber-500/70 overflow-hidden flex items-center justify-center shrink-0 transition hover:scale-105 cursor-pointer"
+            >
+              <img src="${player.avatar}" alt="${player.name}" class="w-full h-full object-cover" onerror="this.onerror=null;${player.avatarFallback === '?' ? `this.parentElement.innerHTML='<span class=\\'font-display font-black text-2xl text-slate-300\\'>?</span>';this.parentElement.style.backgroundColor='#1e293b';` : `this.src='${CARP_SVG_DATA_URI}';`}" />
+            </button>`
+          : `<button
+              type="button"
+              aria-label="Xem evaluation của ${player.name}"
+              class="w-11 h-11 rounded-xl border-2 flex items-center justify-center font-display font-black text-2xl shrink-0 transition hover:scale-105 cursor-pointer ${avatarFrameClass}"
+            >?</button>`;
+
+        if (activeTab === 'ovr') {
+          const statBadgesHtml = STAT_BADGES.map(st => {
+            const val = player[st.id];
+            const gr = getGrade(val);
+            const cls = getGradeBadgeClasses(gr);
+            return `
+              <div class="flex flex-col items-center justify-center min-w-[46px] px-1.5 py-1 rounded-lg border ${cls}">
+                <span class="text-[9px] font-bold tracking-wider opacity-80 leading-none">${st.short}</span>
+                <div class="flex items-baseline gap-0.5 mt-0.5">
+                  <span class="text-xs font-extrabold leading-none">${val}</span>
+                  <span class="text-[9px] font-black leading-none">${gr}</span>
+                </div>
+              </div>
+            `;
+          }).join('');
+
+          return `
+            <div
+              data-player="${player.name}"
+              class="player-row grid grid-cols-1 md:grid-cols-12 items-center gap-3 px-3.5 py-3 rounded-xl border transition-all duration-150 cursor-pointer ${rowRankClass}"
+            >
+              <!-- Mobile top bar / Desktop col 1-5 -->
+              <div class="flex items-center gap-3 md:col-span-5 min-w-0">
+                <div class="w-8 h-8 rounded-lg font-display font-black text-sm flex items-center justify-center shrink-0 ${medalClass}">
+                  ${rank}
+                </div>
+                ${avatarHtml}
+                <div class="min-w-0 flex-1">
+                  <div class="font-display font-bold text-base sm:text-lg text-white truncate">${player.name}</div>
+                  <div class="text-[11px] text-slate-400">Hạng ${ovrGrade} • Bấm xem Radar</div>
+                </div>
+                <!-- Mobile OVR badge -->
+                <div class="md:hidden px-3 py-1.5 rounded-xl border font-display font-black text-sm ${ovrBadgeClass}">
+                  ${player.ovr} <span class="text-[10px]">${ovrGrade}</span>
+                </div>
+              </div>
+
+              <!-- Desktop OVR -->
+              <div class="hidden md:flex md:col-span-1 justify-center">
+                <div class="px-2.5 py-1.5 rounded-xl border text-center min-w-[54px] ${ovrBadgeClass}">
+                  <div class="font-display font-black text-base leading-none">${player.ovr}</div>
+                  <div class="text-[10px] font-black leading-none mt-0.5">${ovrGrade}</div>
+                </div>
+              </div>
+
+              <!-- 6 Stat Badges -->
+              <div class="md:col-span-6 flex items-center justify-start md:justify-end gap-1.5 overflow-x-auto pb-0.5 md:pb-0">
+                ${statBadgesHtml}
+              </div>
+            </div>
+          `;
+        } else {
+          // Single Stat Tab Layout
+          const statVal = player[activeTab];
+          const statGrade = getGrade(statVal);
+          const statBadgeClass = getGradeBadgeClasses(statGrade);
+          const activeMeta = TABS.find(t => t.id === activeTab);
+
+          return `
+            <div
+              data-player="${player.name}"
+              class="player-row grid grid-cols-12 items-center gap-3 px-3.5 py-3 rounded-xl border transition-all duration-150 cursor-pointer ${rowRankClass}"
+            >
+              <div class="col-span-2 sm:col-span-1 flex justify-center">
+                <div class="w-8 h-8 rounded-lg font-display font-black text-sm flex items-center justify-center shrink-0 ${medalClass}">
+                  ${rank}
+                </div>
+              </div>
+
+              <div class="col-span-6 sm:col-span-5 flex items-center gap-3 min-w-0">
+                ${avatarHtml}
+                <div class="min-w-0">
+                  <div class="font-display font-bold text-base sm:text-lg text-white truncate">${player.name}</div>
+                  <div class="text-[11px] text-slate-400">OVR ${player.ovr} (${ovrGrade})</div>
+                </div>
+              </div>
+
+              <div class="hidden sm:flex sm:col-span-2 justify-center">
+                <span class="px-2.5 py-1 rounded-lg border text-xs font-bold ${ovrBadgeClass}">
+                  OVR ${player.ovr}
+                </span>
+              </div>
+
+              <div class="col-span-4 flex items-center justify-end gap-2 pr-1">
+                <div class="flex items-center gap-2 px-3 py-1.5 rounded-xl border ${statBadgeClass}">
+                  <span class="text-[10px] font-bold opacity-80 hidden sm:inline">${activeMeta.short}</span>
+                  <span class="font-display font-black text-lg leading-none">${statVal}</span>
+                  <span class="font-display font-black text-sm leading-none px-1.5 py-0.5 rounded bg-black/25">${statGrade}</span>
+                </div>
+              </div>
+            </div>
+          `;
+        }
+      }).join('');
+
+      // Attach click listeners to open Blue Lock modal
+      listEl.querySelectorAll('.player-row').forEach(row => {
+        row.addEventListener('click', () => {
+          const pName = row.dataset.player;
+          const player = PLAYERS.find(p => p.name === pName);
+          if (player) openModal(player);
+        });
+      });
+    }
+
+    // =========================================================================
+    // 5. BLUE LOCK COMPREHENSIVE EVALUATION MODAL & SVG RADAR CHART
+    // =========================================================================
+    function openModal(player) {
+      const ovrGrade = getGrade(player.ovr);
+
+      // Name & OVR
+      document.getElementById('modalPlayerName').textContent = player.name.toUpperCase();
+      document.getElementById('modalOvrScore').textContent = player.ovr;
+      document.getElementById('modalOvrGrade').textContent = ovrGrade;
+
+      // Avatar inside Pentagon frame
+      const modalAvatarBox = document.getElementById('modalAvatarBox');
+      if (player.avatar) {
+        modalAvatarBox.style.backgroundColor = player.avatarBg || '#ffffff';
+        modalAvatarBox.innerHTML = `<img src="${player.avatar}" alt="${player.name}" class="w-full h-full object-cover" onerror="this.onerror=null;${player.avatarFallback === '?' ? `this.parentElement.style.backgroundColor='#ffffff';this.parentElement.innerHTML='<span class=\\'font-display font-black text-6xl text-black select-none leading-none -mt-1\\'>?</span>';` : `this.src='${CARP_SVG_DATA_URI}';`}" />`;
+      } else {
+        modalAvatarBox.style.backgroundColor = '#ffffff';
+        modalAvatarBox.innerHTML = `<span class="font-display font-black text-6xl text-black select-none leading-none -mt-1">?</span>`;
+      }
+
+      // Ranking Breakdown with Black Triangle Pointer
+      const breakdownEl = document.getElementById('modalBreakdown');
+      breakdownEl.innerHTML = RANK_SCALE.map(item => {
+        const isCurrent = item.grade === ovrGrade;
+        return `
+          <div class="flex items-center justify-between px-1 py-0.5 rounded ${isCurrent ? 'bg-black/10 font-black' : 'text-neutral-800 font-semibold'}">
+            <div class="flex items-center gap-1.5 w-8">
+              <span class="inline-block w-2 text-[9px] leading-none">${isCurrent ? '▶' : ''}</span>
+              <span class="font-display font-black text-sm">${item.grade}</span>
+            </div>
+            <span class="text-[11px] tracking-tight">${item.range}</span>
+          </div>
+        `;
+      }).join('');
+
+      // Draw Circular Dial + Hexagonal Radar SVG
+      drawBlueLockRadar(player);
+
+      // Show Modal with transition
+      const modal = document.getElementById('evalModal');
+      const card = document.getElementById('modalCard');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      requestAnimationFrame(() => {
+        modal.classList.remove('opacity-0');
+        card.classList.remove('scale-95', 'opacity-0');
+        card.classList.add('scale-100', 'opacity-100');
+      });
+    }
+
+    function closeModal() {
+      const modal = document.getElementById('evalModal');
+      const card = document.getElementById('modalCard');
+      modal.classList.add('opacity-0');
+      card.classList.remove('scale-100', 'opacity-100');
+      card.classList.add('scale-95', 'opacity-0');
+      setTimeout(() => {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }, 200);
+    }
+
+    function drawBlueLockRadar(player) {
+      const svg = document.getElementById('radarSvg');
+      const cx = 210;
+      const cy = 210;
+      const maxHexR = 104;     // Radius for score = 100
+      const outerDialR = 192;  // Outer circular ring
+      const midDialR = 178;    // Tick outer ring
+      const innerDialR = 162;  // Tick inner ring
+
+      // Exact requested axis layout (starting Top, going clockwise)
+      const axes = [
+        { key: 'spe', label: 'SPEED',    jp: '速さ',     angle: -90 },
+        { key: 'def', label: 'DEFENSE',  jp: '守備力',   angle: -30 },
+        { key: 'pas', label: 'PASS',     jp: 'パス',     angle:  30 },
+        { key: 'dri', label: 'DRIBBLE',  jp: 'ドリブル', angle:  90 },
+        { key: 'sho', label: 'SHOOT',    jp: 'シュート', angle: 150 },
+        { key: 'phy', label: 'PHYSICAL', jp: 'フィジカル', angle: 210 }, // Replaces OFFENSE
+      ];
+
+      const degToRad = d => (d * Math.PI) / 180;
+      const pointAt = (angleDeg, radius) => ({
+        x: cx + Math.cos(degToRad(angleDeg)) * radius,
+        y: cy + Math.sin(degToRad(angleDeg)) * radius,
+      });
+
+      let html = '';
+
+      // 1. Outer Circular Dial & Tick Marks
+      html += `<circle cx="${cx}" cy="${cy}" r="${outerDialR}" fill="#ffffff" stroke="#000000" stroke-width="2.5" />`;
+      html += `<circle cx="${cx}" cy="${cy}" r="${midDialR}" fill="none" stroke="#000000" stroke-width="1" />`;
+      html += `<circle cx="${cx}" cy="${cy}" r="${innerDialR}" fill="none" stroke="#000000" stroke-width="1" />`;
+
+      for (let i = 0; i < 60; i++) {
+        const ang = i * 6;
+        const p1 = pointAt(ang, innerDialR);
+        const p2 = pointAt(ang, midDialR);
+        const sw = i % 5 === 0 ? 1.5 : 0.7;
+        html += `<line x1="${p1.x.toFixed(1)}" y1="${p1.y.toFixed(1)}" x2="${p2.x.toFixed(1)}" y2="${p2.y.toFixed(1)}" stroke="#000000" stroke-width="${sw}" />`;
+      }
+
+      // 2. Gray Outer Hexagon Background (100 mark)
+      const outerHexPts = axes.map(a => {
+        const p = pointAt(a.angle, maxHexR);
+        return `${p.x.toFixed(1)},${p.y.toFixed(1)}`;
+      }).join(' ');
+      html += `<polygon points="${outerHexPts}" fill="#c4c4c4" stroke="#000000" stroke-width="1.8" />`;
+
+      // 3. Axis Lines
+      axes.forEach(a => {
+        const p = pointAt(a.angle, maxHexR);
+        html += `<line x1="${cx}" y1="${cy}" x2="${p.x.toFixed(1)}" y2="${p.y.toFixed(1)}" stroke="#333333" stroke-width="1" />`;
+      });
+
+      // 4. Player Stats Polygon (White filled with sharp black stroke, matching Blue Lock manga)
+      const statPts = axes.map(a => {
+        const val = Math.max(0, Math.min(100, player[a.key]));
+        const p = pointAt(a.angle, (val / 100) * maxHexR);
+        return `${p.x.toFixed(1)},${p.y.toFixed(1)}`;
+      }).join(' ');
+      html += `<polygon points="${statPts}" fill="#ffffff" fill-opacity="0.95" stroke="#000000" stroke-width="2.2" />`;
+
+      // Internal axis guide lines over white polygon for blueprint clarity
+      axes.forEach(a => {
+        const p = pointAt(a.angle, maxHexR);
+        html += `<line x1="${cx}" y1="${cy}" x2="${p.x.toFixed(1)}" y2="${p.y.toFixed(1)}" stroke="#000000" stroke-width="0.7" stroke-opacity="0.55" />`;
+      });
+
+      // 5. "100" Small Labels at Outer Hexagon Corners
+      axes.forEach(a => {
+        const p = pointAt(a.angle, maxHexR + 10);
+        html += `
+          <text x="${p.x.toFixed(1)}" y="${(p.y + 3).toFixed(1)}" text-anchor="middle" font-size="7.5" font-weight="800" fill="#222222" font-family="Inter, sans-serif">100</text>
+        `;
+      });
+
+      // 6. Numeric Stat Values Inside Near Each Vertex
+      axes.forEach(a => {
+        const val = player[a.key];
+        const r = Math.max(24, (val / 100) * maxHexR - 14);
+        const p = pointAt(a.angle, r);
+        html += `
+          <text x="${p.x.toFixed(1)}" y="${(p.y + 4).toFixed(1)}" text-anchor="middle" font-size="11.5" font-weight="900" fill="#000000" font-family="Space Grotesk, Inter, sans-serif">${val}</text>
+        `;
+      });
+
+      // 7. Labels, Japanese Subtitles & Large Outlined Letter Grades Around Ring
+      const labelPositions = [
+        { x: 210, y: 58,  gradeOffsetY: 31 },  // SPEED (Top)
+        { x: 332, y: 128, gradeOffsetY: 31 },  // DEFENSE (Top-Right)
+        { x: 332, y: 274, gradeOffsetY: 31 },  // PASS (Bottom-Right)
+        { x: 210, y: 342, gradeOffsetY: 30 },  // DRIBBLE (Bottom)
+        { x: 88,  y: 274, gradeOffsetY: 31 },  // SHOOT (Bottom-Left)
+        { x: 88,  y: 128, gradeOffsetY: 31 },  // PHYSICAL (Top-Left)
+      ];
+
+      axes.forEach((a, idx) => {
+        const pos = labelPositions[idx];
+        const grade = getGrade(player[a.key]);
+        html += `
+          <g>
+            <text x="${pos.x}" y="${pos.y}" text-anchor="middle" font-size="11.5" font-weight="900" fill="#000000" letter-spacing="0.4" font-family="Space Grotesk, Inter, sans-serif">${a.label}</text>
+            <text x="${pos.x}" y="${pos.y + 11}" text-anchor="middle" font-size="8" font-weight="700" fill="#111111" font-family="Inter, sans-serif">${a.jp}</text>
+            <text x="${pos.x}" y="${pos.y + pos.gradeOffsetY + 12}" text-anchor="middle" font-size="36" font-weight="900" fill="#ffffff" stroke="#000000" stroke-width="2.5" paint-order="stroke" font-family="Space Grotesk, Inter, sans-serif">${grade}</text>
+          </g>
+        `;
+      });
+
+      svg.innerHTML = html;
+    }
+
+    // =========================================================================
+    // 6. EVENT LISTENERS & INIT
+    // =========================================================================
+    document.getElementById('searchInput').addEventListener('input', (e) => {
+      searchQuery = e.target.value;
+      renderLeaderboard();
+    });
+
+    document.getElementById('closeModalBtn').addEventListener('click', closeModal);
+
+    document.getElementById('evalModal').addEventListener('click', (e) => {
+      if (e.target.id === 'evalModal') closeModal();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeModal();
+    });
+
+    // Initial Render
+    renderTabs();
+    renderLeaderboard();
+  </script>
+</body>
+</html>
